@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بوابة المعلمين — حلقات المنار</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div class="overlay" id="overlay"></div>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <h2 class="sidebar__title">بوابة المعلمين</h2>
+      <hr class="sidebar__divider" />
+      <nav class="sidebar__nav">
+        <a class="nav-item nav-item--user" href="#" id="user-btn-mobile"><span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 19.5a6.5 6.5 0 0 1 13 0"/></svg></span><span class="nav-label">محمد قاري عبد الملك</span></span></a>
+        <a class="nav-item is-active" href="#" data-tv="home"><span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M5 18a7 7 0 1 1 14 0"/><path d="M12 18l4-3"/><circle cx="12" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg></span><span class="nav-label">الرئيسية</span></span></a>
+        <a class="nav-item" href="#" data-tv="circles"><span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M12 15.5v3.5"/><path d="M8.5 21l3.5-2 3.5 2"/></svg></span><span class="nav-label">الحلقات</span></span></a>
+        <a class="nav-item" href="#" data-tv="results"><span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M9 19h6"/></svg></span><span class="nav-label">نتائج الإختبارات</span></span></a>
+        <a class="nav-item" href="#" data-tv="mail"><span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-8-8-4z"/></svg></span><span class="nav-label">البريد</span></span></a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <header class="topbar topbar--main">
+        <div class="topbar__right">
+          <button class="collapse-toggle" id="collapse-toggle" aria-label="طي القائمة">
+            <svg class="ico-dots" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+            <svg class="ico-bars" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <span class="topbar__brand">حلقات جامع المنار | دورة مكثفة</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px">
+          <button class="topbar__user" id="user-btn"><span id="user-name">محمد قاري عبد الملك</span> <span class="car">▾</span></button>
+        </div>
+      </header>
+
+      <div class="content__body">
+        <!-- الرئيسية -->
+        <section class="view" id="tview-home">
+          <div class="tp-head">
+            <div class="tp-head__right">
+              <button class="btn-pill btn-dk-outline">ترشيح طلاب للإختبارات الفصلية</button>
+              <button class="btn-pill btn-dk-outline">ترشيح طلاب</button>
+            </div>
+            <select class="searchbar__select" id="tp-circle-select" style="max-width:220px"></select>
+          </div>
+
+          <div class="card-block">
+            <div class="tp-card-head">
+              <div class="tp-card-head__right">
+                <span class="tp-circle-tag" id="tp-circle-tag">حلقة الذكر</span>
+                <div class="tp-tabs" id="tp-period-tabs">
+                  <button class="tp-tab" data-period="day">إنجاز اليوم</button>
+                  <button class="tp-tab" data-period="week">إنجاز الأسبوع</button>
+                  <button class="tp-tab" data-period="cumulative">الإنجاز التراكمي</button>
+                </div>
+              </div>
+              <div class="tp-card-head__right">
+                <button class="btn-pill btn-teal-outline" id="tp-group-att">تسجيل تحضير جماعي</button>
+                <span class="tp-lock"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+              </div>
+            </div>
+            <div class="tp-legend">
+              <span><span class="dot dot-present">ح</span> حاضر</span>
+              <span><span class="dot dot-absent">غ</span> غائب</span>
+              <span><span class="dot dot-excused">س</span> مستأذن</span>
+              <span><span class="dot dot-late">ت</span> متأخر</span>
+              <span><span class="dot dot-vac">ا</span> إجازة</span>
+            </div>
+            <div class="tp-students" id="tp-students"></div>
+          </div>
+
+          <div class="card-block" id="tp-rec-card"></div>
+        </section>
+
+        <!-- الإنجاز التفصيلي -->
+        <section class="view" id="tview-ach" hidden></section>
+
+        <!-- الحلقات -->
+        <section class="view" id="tview-circles" hidden>
+          <div class="card-block">
+            <div class="panelhead"><h2 class="panelhead__title">حلقاتي</h2></div>
+            <table class="tbl"><thead><tr><th class="col-idx">#</th><th class="col-name">الحلقة</th><th>عدد الطلاب</th><th>الإجراءات</th></tr></thead>
+            <tbody id="tp-circles-body"></tbody></table>
+          </div>
+        </section>
+
+        <!-- نتائج الإختبارات -->
+        <section class="view" id="tview-results" hidden>
+          <div class="tp-head">
+            <button class="btn-pill btn-dk">نتائج الإختبارات الفصلية</button>
+            <div></div>
+          </div>
+          <div id="tp-results-list"></div>
+        </section>
+
+        <!-- البريد -->
+        <section class="view" id="tview-mail" hidden>
+          <div class="card-block">
+            <div class="panelhead"><h2 class="panelhead__title">البريد</h2></div>
+            <table class="tbl"><thead><tr><th class="col-idx">#</th><th class="col-name">الرسالة</th><th>التاريخ</th></tr></thead>
+            <tbody><tr><td colspan="3" class="tbl-empty">لا توجد بيانات مسجلة</td></tr></tbody></table>
+          </div>
+        </section>
+
+        <!-- الملف الشخصي -->
+        <section class="view" id="tview-profile" hidden>
+          <div class="card-block" style="overflow:hidden;padding:0">
+            <div class="profile-banner"><img src="../assets/img/quran-banner.jpg" alt="" onerror="this.style.display='none'" /></div>
+            <div style="padding:0 22px 22px">
+              <div class="profile-head">
+                <button class="profile-logout" id="profile-logout"><svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>تسجيل الخروج</button>
+                <h2 id="profile-name">محمد قاري عبد الملك</h2>
+              </div>
+              <h3 class="profile-section-title">تحديث بيانات الملف الشخصي</h3>
+              <div class="form-grid2">
+                <div class="form-field"><label class="form-field__label">الإسم الأول <span style="color:#dc3545">*</span></label><input class="form-control" type="text" value="محمد" /></div>
+                <div class="form-field"><label class="form-field__label">الإسم الأخير <span style="color:#dc3545">*</span></label><input class="form-control" type="text" value="عبد الملك" /></div>
+                <div class="form-field"><label class="form-field__label">البريد الإلكتروني <span style="color:#dc3545">*</span></label><input class="form-control" type="text" value="teacher@manar.sa" /></div>
+                <div class="form-field"><label class="form-field__label">رقم الهاتف <span style="color:#dc3545">*</span></label><div class="phone-input"><span class="phone-flag"><span class="caret">▼</span><span class="flag"></span></span><input type="text" value="055 476 1879" /></div></div>
+                <div class="form-field"><label class="form-field__label">كلمة المرور الحالية</label><input class="form-control form-control--filled" type="password" value="123456" /></div>
+                <div class="form-field"><label class="form-field__label">كلمة المرور الجديدة</label><input class="form-control" type="password" /></div>
+                <div class="form-field"><label class="form-field__label">تأكيد كلمة المرور الجديدة</label><input class="form-control" type="password" /></div>
+              </div>
+              <div class="form-actions" style="justify-content:flex-start"><button class="btn-pill btn-teal">حفظ</button></div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <footer class="tp-footer">
+        <span>© 2026 منصة خليل</span>
+        <span class="tp-footer__links">معلومات عن منصة خليل &nbsp;•&nbsp; الشروط والأحكام &nbsp;•&nbsp; سياسات الخصوصية</span>
+      </footer>
+    </main>
+  </div>
+
+  <div id="tp-modal-root"></div>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/supabase-client.js"></script>
+  <script src="../assets/js/demo-data.js"></script>
+  <script src="../assets/js/auth.js"></script>
+  <script src="../assets/js/quran-pages.js"></script>
+  <script src="../assets/js/teacher-portal.js"></script>
+</body>
+</html>

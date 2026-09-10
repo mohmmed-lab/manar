@@ -1,0 +1,1934 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة المشرف — حلقات المنار</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div class="overlay" id="overlay"></div>
+  <div class="layout">
+
+    <!-- ===== القائمة الجانبية: بوابة الإدارة ===== -->
+    <aside class="sidebar" id="sidebar" style="--side-bg:#4a463f">
+      <h2 class="sidebar__title">بوابة الإدارة</h2>
+      <hr class="sidebar__divider" />
+
+      <nav class="sidebar__nav">
+
+        <a class="nav-item nav-item--user" href="#" id="user-btn-mobile">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 19.5a6.5 6.5 0 0 1 13 0"/></svg></span><span class="nav-label">مصطفى قدسي</span></span>
+        </a>
+
+        <a class="nav-item is-active" href="#" data-view="dashboard">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M5 18a7 7 0 1 1 14 0"/><path d="M12 18l4-3"/><circle cx="12" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg></span><span class="nav-label">لوحة التحكم</span></span>
+        </a>
+
+        <a class="nav-item" href="#" data-view="courses">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17"/><path d="M8 3v3M16 3v3"/></svg></span><span class="nav-label">الدورات</span></span>
+        </a>
+
+        <a class="nav-item" href="#" data-view="circles">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M12 15.5v3.5"/><path d="M8.5 21l3.5-2 3.5 2"/></svg></span><span class="nav-label">الحلقات</span></span>
+        </a>
+
+        <a class="nav-item" href="#" data-view="teachers">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5"/><path d="M3.5 13h17"/></svg></span><span class="nav-label">المعلمون</span></span>
+        </a>
+
+        <a class="nav-item" href="#" data-view="students">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 19.5a6.5 6.5 0 0 1 13 0"/></svg></span><span class="nav-label">الطلاب</span></span>
+        </a>
+
+        <a class="nav-item" href="#" data-view="users">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 19.5a6.5 6.5 0 0 1 13 0"/></svg></span><span class="nav-label">المستخدمين</span></span>
+        </a>
+
+        <button class="nav-item nav-item--group">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M6 18L15 9"/><path d="M16 4l.9 2.1L19 7l-2.1.9L16 10l-.9-2.1L13 7l2.1-.9z"/><path d="M18.6 13.6l.5 1.1 1.1.5-1.1.5-.5 1.1-.5-1.1-1.1-.5 1.1-.5z"/></svg></span><span class="nav-label">أوامر سريعة</span></span>
+          <svg class="nav-chev" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg>
+        </button>
+        <div class="nav-sub">
+          <a class="nav-subitem" href="#" data-view="reviewdir"><span class="sub-txt">اتجاه المراجعة</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="memdir"><span class="sub-txt">اتجاه الحفظ</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="reviewcurr"><span class="sub-txt">مقرر المراجعة</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="memcurr"><span class="sub-txt">مقرر الحفظ</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="distribution"><span class="sub-txt">توزيع الطلاب</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="levels"><span class="sub-txt">المستويات التعليمية</span><span class="sub-dash">-</span></a>
+        </div>
+
+        <a class="nav-item" href="#">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M16.5 3.5l4 4L9 19l-4.5 1 1-4.5z"/><path d="M14 6l4 4"/></svg></span><span class="nav-label">إدارة الإنجاز</span></span>
+        </a>
+
+        <button class="nav-item nav-item--group">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><rect x="5.5" y="11" width="3" height="7" rx=".5"/><rect x="10.5" y="6" width="3" height="12" rx=".5"/><rect x="15.5" y="14" width="3" height="4" rx=".5"/></svg></span><span class="nav-label">التقارير</span></span>
+          <svg class="nav-chev" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg>
+        </button>
+        <div class="nav-sub">
+          <a class="nav-subitem" href="#" data-view="achday"><span class="sub-txt">إنجاز اليوم</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="achcircles"><span class="sub-txt">إنجاز الحلقات</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="attrec"><span class="sub-txt">سجل التحضير</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="today"><span class="sub-txt">تحضير اليوم</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="weekly"><span class="sub-txt">التقارير الأسبوعية</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="awael"><span class="sub-txt">الأوائل</span><span class="sub-dash">-</span></a>
+        </div>
+
+        <button class="nav-item nav-item--group">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v8.5h8.5"/></svg></span><span class="nav-label">الرسوم البيانية</span></span>
+          <svg class="nav-chev" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg>
+        </button>
+        <div class="nav-sub">
+          <a class="nav-subitem" href="#" data-view="charts"><span class="sub-txt">ملخص الحلقات</span><span class="sub-dash">-</span></a>
+        </div>
+
+        <button class="nav-item nav-item--group">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4.5 9a7.5 7.5 0 0 1 12.9-3.2L20 8"/><path d="M20 4v4h-4"/><path d="M19.5 15a7.5 7.5 0 0 1-12.9 3.2L4 16"/><path d="M4 20v-4h4"/></svg></span><span class="nav-label">متابعة التسجيل</span></span>
+          <svg class="nav-chev" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg>
+        </button>
+        <div class="nav-sub">
+          <a class="nav-subitem" href="#" data-view="regdaily"><span class="sub-txt">متابعة التسجيل اليومي</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="regweekly"><span class="sub-txt">متابعة التسجيل الأسبوعي</span><span class="sub-dash">-</span></a>
+        </div>
+
+        <a class="nav-item" href="#" data-view="mail">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-8-8-4z"/></svg></span><span class="nav-label">البريد</span></span>
+        </a>
+
+        <button class="nav-item nav-item--group">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="16" rx="2"/><circle cx="8.5" cy="3.4" r=".7" fill="currentColor" stroke="none"/><circle cx="12" cy="3.4" r=".7" fill="currentColor" stroke="none"/><circle cx="15.5" cy="3.4" r=".7" fill="currentColor" stroke="none"/><path d="M9 10h6M9 14h5"/></svg></span><span class="nav-label">بوابة الإختبارات</span></span>
+          <svg class="nav-chev" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg>
+        </button>
+        <div class="nav-sub">
+          <a class="nav-subitem" href="#" data-view="results"><span class="sub-txt">النتائج</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="paths"><span class="sub-txt">المسارات</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="groups"><span class="sub-txt">المجموعات</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="exams"><span class="sub-txt">الإختبارات الفصلية</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="criteria"><span class="sub-txt">معايير التحكيم</span><span class="sub-dash">-</span></a>
+        </div>
+
+        <a class="nav-item" href="#" data-view="events">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 6.5 5 4 6v13c2.5-1 6-1 8 .5 2-1.5 5.5-1.5 8-.5V6c-2.5-1-6-1-8 .5z"/><path d="M12 6.5v13"/></svg></span><span class="nav-label">سجل الأحداث</span></span>
+        </a>
+
+        <button class="nav-item nav-item--group">
+          <span class="nav-cluster"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M12 3.5l7.5 4.2v8.6L12 20.5l-7.5-4.2V7.7z"/><path d="M4.7 7.8L12 12l7.3-4.2M12 12v8.5"/></svg></span><span class="nav-label">الإعدادات</span></span>
+          <svg class="nav-chev" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg>
+        </button>
+        <div class="nav-sub">
+          <a class="nav-subitem" href="#" data-view="pages"><span class="sub-txt">الصفحات</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="screens"><span class="sub-txt">شاشات البث المباشر</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="school"><span class="sub-txt">بيانات المدرسة</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="childgroups"><span class="sub-txt">مجموعات الأبناء</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="evalgroups"><span class="sub-txt">مجموعات التقييم</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="regpage"><span class="sub-txt">صفحة تسجيل الطالب</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#"><span class="sub-txt">سجل إنجاز الطالب</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#"><span class="sub-txt">المستويات التعليمية</span><span class="sub-dash">-</span></a>
+          <a class="nav-subitem" href="#" data-view="transport"><span class="sub-txt">إدارة النقل</span><span class="sub-dash">-</span></a>
+        </div>
+
+      </nav>
+    </aside>
+
+    <!-- ===== المحتوى ===== -->
+    <main class="content">
+      <header class="topbar topbar--main">
+        <div class="topbar__right">
+          <button class="collapse-toggle" id="collapse-toggle" aria-label="طي القائمة">
+            <svg class="ico-dots" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+            <svg class="ico-bars" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <span class="topbar__brand">حلقات جامع المنار</span>
+        </div>
+        <button class="topbar__user" id="user-btn"><span id="user-name">مصطفى قدسي</span> <span class="car">▾</span></button>
+      </header>
+      <div class="content__body">
+        <section class="view" id="view-dashboard">
+        <div class="dash">
+
+          <!-- بطاقات الإحصاء -->
+          <section class="stats">
+            <div class="stat-card stat-card--teal">
+              <div class="stat-card__top">
+                <div class="stat-card__text">
+                  <div class="stat-card__label">الحلقات</div>
+                  <div class="stat-card__num" id="stat-circles">0</div>
+                </div>
+                <div class="stat-card__icon"><svg viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M12 15.5v3.5"/><path d="M8.5 21l3.5-2 3.5 2"/></svg></div>
+              </div>
+              <div class="stat-card__divider"></div>
+              <div class="stat-card__space"></div>
+            </div>
+
+            <div class="stat-card stat-card--orange">
+              <div class="stat-card__top">
+                <div class="stat-card__text">
+                  <div class="stat-card__label">الطلاب</div>
+                  <div class="stat-card__num" id="stat-students">0</div>
+                </div>
+                <div class="stat-card__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></div>
+              </div>
+              <div class="stat-card__divider"></div>
+              <div class="stat-card__space"></div>
+            </div>
+
+            <div class="stat-card stat-card--green">
+              <div class="stat-card__top">
+                <div class="stat-card__text">
+                  <div class="stat-card__label">المعلمون</div>
+                  <div class="stat-card__num" id="stat-teachers">0</div>
+                </div>
+                <div class="stat-card__icon"><svg viewBox="0 0 24 24"><rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5"/><path d="M3.5 13h17"/></svg></div>
+              </div>
+              <div class="stat-card__divider"></div>
+              <div class="stat-card__space"></div>
+            </div>
+          </section>
+
+          <!-- إجمالي عدد الطلاب لكل جزء -->
+          <section class="card-block">
+            <div class="juz">
+              <div class="juz__title">إجمالي عدد الطلاب لكل جزء:</div>
+              <div class="juz__main">
+                <div class="juz__track" id="juz-track"><!-- تُولَّد المربعات بالجافاسكربت --></div>
+                <div class="juz__bar">
+                  <button class="juz__arrow" id="juz-start" aria-label="نحو الجزء الأول"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+                  <div class="juz__scrollbar" id="juz-scrollbar"><div class="juz__thumb" id="juz-thumb"></div></div>
+                  <button class="juz__arrow" id="juz-more" aria-label="نحو الأجزاء الأعلى"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- الزيارات لسجل إنجاز الطالب -->
+          <section class="card-block visits">
+            <h2 class="visits__title">الزيارات لسجل إنجاز الطالب</h2>
+            <table class="visits__table">
+              <thead>
+                <tr>
+                  <th>الطالب</th>
+                  <th>الزيارات</th>
+                  <th>التاريخ</th>
+                  <th>منذ</th>
+                </tr>
+              </thead>
+              <tbody id="visits-body"></tbody>
+            </table>
+            <div id="visits-empty" class="visits__empty" style="display:none">لا توجد زيارات مسجّلة بعد.</div>
+            <a class="visits__more" href="#">المزيد</a>
+          </section>
+
+        </div>
+        </section>
+
+        <!-- ===== الحلقات ===== -->
+        <section class="view" id="view-circles" hidden>
+
+          <!-- قائمة الحلقات -->
+          <div id="circles-list">
+            <div class="searchbar">
+              <button class="searchbar__btn" id="btn-search">بحث</button>
+              <select class="searchbar__select" id="q-cat"><option>التصنيفات</option></select>
+              <input class="searchbar__input" id="q-teacher" type="text" placeholder="البحث باسم المعلم" />
+              <input class="searchbar__input" id="q-circle" type="text" placeholder="البحث باسم الحلقة" />
+            </div>
+
+            <div class="card-block">
+              <div class="panelhead">
+                <h2 class="panelhead__title">الحلقات</h2>
+                <div class="panelhead__actions">
+                  <button class="btn-pill btn-teal" id="btn-add-circle">إضافة حلقة</button>
+                  <button class="btn-pill btn-teal-outline" id="btn-cat-circles">تصنيف الحلقات</button>
+                </div>
+              </div>
+              <table class="tbl">
+                <thead>
+                  <tr>
+                    <th class="col-idx">#</th>
+                    <th class="col-name">إسم الحلقة</th>
+                    <th>التصنيف</th>
+                    <th>المعلم</th>
+                    <th>عدد الطلاب</th>
+                    <th>الإجراءات</th>
+                  </tr>
+                </thead>
+                <tbody id="circles-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- نموذج إضافة/تعديل حلقة -->
+          <div id="circle-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title" id="circle-form-title">إضافة حلقة</h2>
+              <div class="form-field">
+                <label class="form-field__label" for="cf-name">إسم الحلقة</label>
+                <input class="form-control" id="cf-name" type="text" />
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label class="form-field__label" for="cf-teacher">المعلم</label>
+                  <select class="form-control" id="cf-teacher"></select>
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label" for="cf-category">تصنيفات الحلقة</label>
+                  <select class="form-control" id="cf-category"><option value="">...اختر تصنيفات الحلقة</option></select>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button class="btn-pill btn-teal" id="cf-submit">إضافة</button>
+                <button class="btn-pill btn-dark" id="cf-cancel">رجوع</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===== تصنيف الحلقات (القائمة) ===== -->
+          <div id="cat-list" hidden>
+            <div class="card-block">
+              <div class="panelhead">
+                <h2 class="panelhead__title">تصنيف الحلقات</h2>
+                <div class="panelhead__actions">
+                  <button class="btn-pill btn-teal" id="btn-add-cat">إضافة تصنيف حلقة</button>
+                  <button class="btn-pill btn-dark" id="cat-back">رجوع</button>
+                </div>
+              </div>
+              <table class="tbl">
+                <thead>
+                  <tr>
+                    <th class="col-idx">#</th>
+                    <th class="col-name">الإسم</th>
+                    <th>الحلقات</th>
+                    <th>الإجراءات</th>
+                  </tr>
+                </thead>
+                <tbody id="cat-tbody"></tbody>
+              </table>
+              <div id="cat-empty" class="tbl-empty">لا توجد بيانات مسجلة</div>
+            </div>
+          </div>
+
+          <!-- ===== إضافة تصنيف حلقة (نموذج) ===== -->
+          <div id="cat-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة تصنيف حلقة</h2>
+              <div class="cat-fields">
+                <div class="form-field">
+                  <label class="form-field__label">الإسم</label>
+                  <input class="form-control" id="cat-name" type="text" />
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label">الحلقات</label>
+                  <select class="form-control cat-listbox" id="cat-circles" multiple size="5"></select>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button class="btn-pill btn-teal" id="cat-submit">إضافة</button>
+                <button class="btn-pill btn-dark" id="cat-form-back">رجوع</button>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ===== المعلمون ===== -->
+        <section class="view" id="view-teachers" hidden>
+          <div id="teacher-list">
+          <div class="searchbar searchbar--center">
+            <button class="searchbar__btn" id="t-btn-search">بحث</button>
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <input class="searchbar__input" id="t-search" type="text" placeholder="البحث" />
+          </div>
+
+          <div class="card-block">
+            <div class="panelhead panelhead--teachers">
+              <h2 class="panelhead__title">المعلمون</h2>
+              <div class="teacher-actions">
+                <div class="btn-group btn-group--right">
+                  <button class="btn-pill btn-teal" id="btn-add-teacher">إضافة معلم جديد</button>
+                  <button class="btn-pill btn-teal-outline" id="invite-open">إضافة معلم سابق</button>
+                  <button class="btn-pill btn-green-outline"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8l6 8M15 8l-6 8"/></svg>تصدير Excel</button>
+                  <button class="btn-pill btn-orange-outline"><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7z"/><path d="M14 3v5h5"/></svg>تصدير PDF</button>
+                </div>
+                <div class="btn-group btn-group--left">
+                  <button class="btn-pill btn-gray-outline">تقرير التحضير</button>
+                  <button class="btn-pill btn-gray-outline" id="tatt-open">تحضير المعلمين</button>
+                  <button class="btn-pill btn-gray-outline" id="wp-open">فترات العمل</button>
+                </div>
+              </div>
+            </div>
+
+            <table class="tbl">
+              <thead>
+                <tr>
+                  <th class="col-check"><input type="checkbox" class="head-check" id="t-check-all" /></th>
+                  <th class="col-name">الإسم</th>
+                  <th>نوع المعلم</th>
+                  <th>عدد الطلاب</th>
+                  <th>الحلقات</th>
+                  <th class="col-actions4">الإجراءات</th>
+                </tr>
+              </thead>
+              <tbody id="teachers-tbody"></tbody>
+            </table>
+          </div>
+          </div>
+          <div id="teacher-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة معلم</h2>
+
+              <h3 class="form-section">البيانات الشخصية</h3>
+              <div class="form-grid2">
+                <div class="form-field"><label class="form-field__label">الإسم الأول</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">إسم الأب</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">إسم الجد</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">الإسم الأخير</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">البريد الإلكتروني</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">إسم المستخدم</label><input class="form-control form-control--filled" type="text" placeholder="" value="almanar1435@gmail.com" /></div>
+                <div class="form-field"><label class="form-field__label">رقم الجوال</label><div class="phone-input"><span class="phone-flag"><span class="caret">▼</span><span class="flag"></span></span><input type="text" placeholder="051 234 5678" /></div></div>
+                <div class="form-field"><label class="form-field__label">نوع المعلم</label><select class="form-control" disabled><option selected>معلم حلقة</option></select></div>
+                <div class="form-field"><label class="form-field__label">كلمة المرور</label><input class="form-control form-control--filled" type="password" value="1234567" /></div>
+                <div class="form-field"><label class="form-field__label">تأكيد كلمة المرور</label><input class="form-control" type="password" /></div>
+              </div>
+
+              <hr class="form-divider" />
+
+              <div class="perm-header"><span class="p-title">صلاحيات تسجيل الإنجاز</span><a class="p-all" href="#">اختيار الكل</a></div>
+              <div class="perm-grid">
+                <label class="perm-item"><input type="checkbox" /><span>تعديل إتجاه مقرر المراجعة</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>حذف هدف مقرر المراجعة</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>حذف هدف الحفظ الجديد</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>حذف هدف التثبيت</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تعديل بداية الطالب في مقرر التثبيت</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تعديل موضع بداية الحفظ</span></label>
+              </div>
+
+              <div class="perm-header"><span class="p-title">صلاحيات بيانات الطالب التعليمية</span><a class="p-all" href="#">اختيار الكل</a></div>
+              <div class="perm-grid">
+                <label class="perm-item"><input type="checkbox" /><span>تحديث البيانات التعليمية للطالب</span></label>
+              </div>
+
+              <div class="perm-header"><span class="p-title">صلاحيات بيانات الطالب الشخصية</span><a class="p-all" href="#">اختيار الكل</a></div>
+              <div class="perm-grid">
+                <label class="perm-item"><input type="checkbox" /><span>تحديث إسم الطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث حلقة الطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث المرحلة الدراسية للطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث جوال الطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث جوال ولي أمر الطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث السجل المدني/رقم الإقامة للطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث البريد الإلكتروني للطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث جنسية الطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث تاريخ ميلاد الطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث الحي للطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث رابط موقع البيت (رابط خريطة قوقل) الطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث اشتراك النقل للطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث إرسال الإشعارات للطالب</span></label>
+                <label class="perm-item"><input type="checkbox" /><span>تحديث مستقبل الرسالة للطالب</span></label>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn-pill btn-teal" id="tf-submit">إضافة</button>
+                <button class="btn-pill btn-dark" id="tf-cancel">رجوع</button>
+              </div>
+            </div>
+          </div>
+          <!-- فترات العمل -->
+          <div id="wp-page" hidden>
+            <div class="card-block">
+              <div class="wp-head">
+                <div class="wp-head__right">
+                  <h2 class="panelhead__title">فترات العمل</h2>
+                  <div class="panelhead__actions">
+                    <button class="btn-pill btn-teal" id="wp-add">إضافة فترة</button>
+                    <button class="btn-pill btn-dark" id="wp-back">رجوع</button>
+                  </div>
+                </div>
+                <div class="wp-head__left">
+                  <button class="btn-pill btn-gray-outline">تحضير المعلمين</button>
+                  <button class="btn-pill btn-gray-outline">تقرير التحضير</button>
+                </div>
+              </div>
+              <table class="tbl">
+                <thead><tr><th class="col-idx">#</th><th class="col-name">العنوان</th><th>وقت البدء</th><th>وقت الانتهاء</th><th>الإجراءات</th></tr></thead>
+                <tbody id="wp-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- إضافة فترة عمل -->
+          <div id="wp-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة فترة عمل</h2>
+              <div class="form-field"><label class="form-field__label">العنوان</label><input class="form-control" id="wpf-title" type="text" placeholder="العنوان" /></div>
+              <div class="form-grid2">
+                <div class="form-field"><label class="form-field__label">وقت البدء</label><input class="form-control" id="wpf-start" type="time" /></div>
+                <div class="form-field"><label class="form-field__label">وقت الانتهاء</label><input class="form-control" id="wpf-end" type="time" /></div>
+              </div>
+              <div class="form-actions"><button class="btn-pill btn-teal" id="wpf-add">إضافة</button><button class="btn-pill btn-dark" id="wpf-back">رجوع</button></div>
+            </div>
+          </div>
+
+          <!-- تحضير المعلمين -->
+          <div id="tatt-page" hidden>
+            <div class="searchbar searchbar--center">
+              <button class="searchbar__btn">بحث</button>
+              <select class="searchbar__select"><option>الاثنين - 2026-08-17</option></select>
+            </div>
+            <div class="wp-head">
+              <div class="panelhead__actions">
+                <button class="btn-pill btn-gray-outline">فترات العمل</button>
+                <button class="btn-pill btn-gray-outline">تقرير التحضير</button>
+                <button class="btn-pill btn-gray-outline">إضافة معلم</button>
+              </div>
+              <button class="btn-pill btn-dark" id="tatt-back">رجوع</button>
+            </div>
+            <div class="card-block">
+              <div class="tatt-periods">
+                <span class="p-lbl">فترات العمل :</span>
+                <button class="tatt-period is-active">الفجر</button>
+                <button class="tatt-period">المغرب</button>
+                <button class="tatt-period">العصر</button>
+              </div>
+              <hr class="tabs-divider" />
+              <div class="tatt-grid" id="tatt-grid"></div>
+            </div>
+          </div>
+
+          <!-- دعوة معلم جديد -->
+          <div id="invite-page" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">دعوة معلم جديد</h2>
+              <p class="invite-note">يمكنك دعوة معلم جديد إلى المدرسة بإعطاء البريد الإلكتروني للمعلم وصلاحيات الوصول إلى البيانات.<br />سيتم تنويه المعلم بالبريد الإلكتروني الذي حددته لتسجيل الدخول إلى النظام.</p>
+              <div class="form-field">
+                <label class="form-field__label">البريد الإلكتروني للمعلم</label>
+                <div class="invite-email"><input class="form-control" type="text" /><span class="invite-refresh"><svg viewBox="0 0 24 24"><path d="M20 11a8.1 8.1 0 0 0-15.5-2M4 4v5h5"/><path d="M4 13a8.1 8.1 0 0 0 15.5 2M20 20v-5h-5"/></svg></span></div>
+              </div>
+              <div class="perm-header"><span class="p-title">صلاحيات تسجيل الإنجاز</span><a class="p-all" href="#">اختيار الكل</a></div>
+              <div class="perm-grid"><label class="perm-item"><input type="checkbox" /><span>تعديل إتجاه مقرر المراجعة</span></label><label class="perm-item"><input type="checkbox" /><span>حذف هدف مقرر المراجعة</span></label><label class="perm-item"><input type="checkbox" /><span>حذف هدف الحفظ الجديد</span></label><label class="perm-item"><input type="checkbox" /><span>حذف هدف التثبيت</span></label><label class="perm-item"><input type="checkbox" /><span>تعديل بداية الطالب في مقرر التثبيت</span></label><label class="perm-item"><input type="checkbox" /><span>تعديل موضع بداية الحفظ</span></label></div>
+              <div class="perm-header"><span class="p-title">صلاحيات بيانات الطالب التعليمية</span><a class="p-all" href="#">اختيار الكل</a></div>
+              <div class="perm-grid"><label class="perm-item"><input type="checkbox" /><span>تحديث البيانات التعليمية للطالب</span></label></div>
+              <div class="perm-header"><span class="p-title">صلاحيات بيانات الطالب الشخصية</span><a class="p-all" href="#">اختيار الكل</a></div>
+              <div class="perm-grid"><label class="perm-item"><input type="checkbox" /><span>تحديث إسم الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث حلقة الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث المرحلة الدراسية للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث جوال الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث جوال ولي أمر الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث السجل المدني/رقم الإقامة للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث البريد الإلكتروني للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث جنسية الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث تاريخ ميلاد الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث الحي للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث رابط موقع البيت (رابط خريطة قوقل) الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث اشتراك النقل للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث إرسال الإشعارات للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث مستقبل الرسالة للطالب</span></label></div>
+              <div class="form-actions"><button class="btn-pill btn-teal" id="inv-submit">دعوة</button><button class="btn-pill btn-dark" id="inv-cancel">رجوع</button></div>
+            </div>
+          </div>
+          <!-- ===== بيانات المعلم (تعديل + صلاحيات) ===== -->
+          <div id="tedit-page" hidden>
+            <div class="card-block form-card">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start">
+                <h2 class="tedit-title">بيانات المعلم <span class="hl" id="tedit-name">—</span></h2>
+                <button class="btn-pill btn-dark" id="tedit-back">رجوع</button>
+              </div>
+              <div class="tedit-tabs">
+                <button class="tedit-tab is-active" data-ttab="personal">البيانات الشخصية</button>
+                <button class="tedit-tab" data-ttab="perms">الصلاحيات</button>
+              </div>
+
+              <div id="tedit-personal">
+                <div class="form-grid2">
+                  <div class="form-field"><label class="form-field__label">الإسم الأول</label><input class="form-control" id="te-n1" type="text" /></div>
+                  <div class="form-field"><label class="form-field__label">إسم الأب</label><input class="form-control" id="te-n2" type="text" /></div>
+                  <div class="form-field"><label class="form-field__label">إسم الجد</label><input class="form-control" id="te-n3" type="text" /></div>
+                  <div class="form-field"><label class="form-field__label">الإسم الأخير</label><input class="form-control" id="te-n4" type="text" /></div>
+                  <div class="form-field"><label class="form-field__label">البريد الإلكتروني</label><input class="form-control" id="te-email" type="text" /></div>
+                  <div class="form-field"><label class="form-field__label">إسم المستخدم</label><input class="form-control" id="te-user" type="text" /></div>
+                  <div class="form-field"><label class="form-field__label">رقم الجوال</label><div class="phone-input"><span class="phone-flag"><span class="caret">▼</span><span class="flag"></span></span><input type="text" id="te-phone" placeholder="055 000 0000" /></div></div>
+                  <div class="form-field"><label class="form-field__label">نوع المعلم</label><select class="form-control" id="te-type"><option>معلم حلقة</option><option>معلم مساعد</option><option>مشرف</option></select></div>
+                  <div class="form-field"><label class="form-field__label">كلمة المرور (اختياري)</label><input class="form-control" type="password" /></div>
+                  <div class="form-field"><label class="form-field__label">تأكيد كلمة المرور</label><input class="form-control" type="password" /></div>
+                </div>
+              </div>
+
+              <div id="tedit-perms" hidden>
+                <div class="perm-header"><span class="p-title">صلاحيات تسجيل الإنجاز</span><a class="p-all" href="#">اختيار الكل</a></div>
+                <div class="perm-grid"><label class="perm-item"><input type="checkbox" /><span>تعديل إتجاه مقرر المراجعة</span></label><label class="perm-item"><input type="checkbox" /><span>حذف هدف مقرر المراجعة</span></label><label class="perm-item"><input type="checkbox" /><span>حذف هدف الحفظ الجديد</span></label><label class="perm-item"><input type="checkbox" /><span>حذف هدف التثبيت</span></label><label class="perm-item"><input type="checkbox" /><span>تعديل بداية الطالب في مقرر التثبيت</span></label><label class="perm-item"><input type="checkbox" /><span>تعديل موضع بداية الحفظ</span></label></div>
+                <div class="perm-header"><span class="p-title">صلاحيات بيانات الطالب التعليمية</span><a class="p-all" href="#">اختيار الكل</a></div>
+                <div class="perm-grid"><label class="perm-item"><input type="checkbox" /><span>تحديث البيانات التعليمية للطالب</span></label></div>
+                <div class="perm-header"><span class="p-title">صلاحيات بيانات الطالب الشخصية</span><a class="p-all" href="#">اختيار الكل</a></div>
+                <div class="perm-grid"><label class="perm-item"><input type="checkbox" /><span>تحديث إسم الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث حلقة الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث المرحلة الدراسية للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث جوال الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث جوال ولي أمر الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث السجل المدني/رقم الإقامة للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث البريد الإلكتروني للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث جنسية الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث تاريخ ميلاد الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث الحي للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث رابط موقع البيت (رابط خريطة قوقل) الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث اشتراك النقل للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث إرسال الإشعارات للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث مستقبل الرسالة للطالب</span></label></div>
+              </div>
+
+              <div class="form-actions"><button class="btn-pill btn-teal" id="tedit-save">تعديل</button></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== الطلاب ===== -->
+        <section class="view" id="view-students" hidden>
+          <div id="student-list">
+          <div class="searchbar searchbar--filters">
+            <button class="searchbar__btn" id="s-btn-search">بحث</button>
+            <input class="searchbar__input" id="s-search" type="text" placeholder="البحث" />
+            <div class="msel" data-msel-label="المستويات التعليمية" data-msel-items="levels" data-msel-unit="مستوى"></div>
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <div class="msel" data-msel-label="المرحلة الدراسية" data-msel-items="stages"></div>
+            <div class="msel" data-msel-label="الأجزاء المحفوظة" data-msel-items="juz" data-msel-unit="جزء"></div>
+          </div>
+
+          <div class="period-filters">
+            <button class="period-btn is-active">الكل</button>
+            <button class="period-btn">اليوم</button>
+            <button class="period-btn">آخر 5 أيام</button>
+            <button class="period-btn">آخر شهر</button>
+            <button class="period-btn">آخر 3 أشهر</button>
+            <button class="period-btn">آخر سنة</button>
+          </div>
+
+          <div class="card-block">
+            <div class="tabs" id="students-tabs">
+              <div class="tab is-active">الطلاب المشاركين في الفصل الصيفي 1448</div>
+              <div class="tab">جميع الطلاب</div>
+              <div class="tab">طلبات التسجيل الجديدة <span class="tab-badge">0</span></div>
+              <div class="tab">طلبات الإنضمام لدورة الفصل الصيفي 1448 <span class="tab-badge">0</span></div>
+            </div>
+            <hr class="tabs-divider" />
+
+            <div class="students-head">
+              <h2 class="panelhead__title">الطلاب</h2>
+              <div class="btn-group">
+                <button class="btn-pill btn-teal" id="btn-add-student">إضافة طالب</button>
+                <button class="btn-pill btn-teal-outline" id="btn-add-group">إضافة مجموعة طلاب</button>
+                <button class="btn-pill btn-green-outline"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8l6 8M15 8l-6 8"/></svg>تصدير Excel</button>
+                <button class="btn-pill btn-orange-outline"><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7z"/><path d="M14 3v5h5"/></svg>تصدير PDF</button>
+                <button class="btn-pill btn-yellow-outline"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="8" cy="12" r="2"/><path d="M13 10h5M13 14h5"/></svg>تصدير بطاقات الطلاب</button>
+                <button class="btn-pill btn-dk-outline"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><path d="M14 14h3v3M20 14v6M17 20h3"/></svg>تصدير QRCODE</button>
+              </div>
+            </div>
+
+            <div class="tbl-scroll">
+              <table class="tbl tbl--students">
+                <thead>
+                  <tr>
+                    <th class="col-check"><input type="checkbox" class="head-check" id="s-check-all" /></th>
+                    <th class="col-name">إسم الطالب</th>
+                    <th>الحلقة</th>
+                    <th>المرحلة الدراسية</th>
+                    <th>إنجاز الحفظ</th>
+                    <th>عدد الأجزاء</th>
+                    <th>المستوى التعليمي</th>
+                    <th>هدف الحفظ</th>
+                    <th>هدف التثبيت</th>
+                    <th>هدف المراجعة</th>
+                    <th>الإجراءات</th>
+                  </tr>
+                </thead>
+                <tbody id="students-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+          </div>
+          <div id="student-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة طالب</h2>
+
+              <h3 class="form-section">المعلومات الأساسية</h3>
+              <div class="form-grid2">
+                <div class="form-field"><label class="form-field__label">الإسم الأول</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">اسم الأب</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">اسم الجد</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">اسم العائلة</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">الحلقة</label><select class="form-control"><option></option><option>حلقة النور</option><option>حلقة البشرى</option><option>حلقة الفرقان</option></select></div>
+                <div class="form-field"><label class="form-field__label">المرحلة الدراسية</label><select class="form-control"><option></option><option>روضه</option><option>أول ابتدائي</option><option>ثاني ابتدائي</option><option>ثالث ابتدائي</option><option>رابع ابتدائي</option><option>أول متوسط</option></select></div>
+                <div class="form-field"><label class="form-field__label">جوال الطالب</label><div class="phone-input"><span class="phone-flag"><span class="caret">▼</span><span class="flag"></span></span><input type="text" placeholder="5678 234 051" /></div></div>
+                <div class="form-field"><label class="form-field__label">جوال ولي الأمر</label><div class="phone-input"><span class="phone-flag"><span class="caret">▼</span><span class="flag"></span></span><input type="text" placeholder="5678 234 051" /></div></div>
+              </div>
+
+              <hr class="form-divider" />
+              <h3 class="form-section">المعلومات التعليمية</h3>
+
+              <div class="edu-section">
+                <div class="edu-row">
+                  <div class="edu-check-col">
+                    <div class="edu-status-label">حالة الحفظ</div>
+                    <label class="edu-check"><input type="checkbox" /><span class="check-gold">اكمل حفظ القران</span></label>
+                  </div>
+                  <div class="edu-fields"></div>
+                </div>
+                <hr class="form-divider" />
+
+                <div class="edu-row">
+                  <div class="edu-check-col"><label class="edu-check"><input type="checkbox" /><span class="check-gold">المستوى التعليمي</span></label></div>
+                  <div class="edu-fields"><div class="edu-grid edu-grid--1"><div class="form-field"><label class="form-field__label">المستوى التعليمي</label><select class="form-control"><option></option></select></div></div></div>
+                </div>
+                <hr class="form-divider" />
+
+                <div class="edu-row">
+                  <div class="edu-check-col"><label class="edu-check"><input type="checkbox" /><span class="check-gold">الحفظ</span></label></div>
+                  <div class="edu-fields"><div class="edu-grid">
+                    <div class="form-field"><label class="form-field__label">من سورة</label><select class="form-control"><option selected>النَّاس</option><option>الفَلَق</option><option>الإخلاص</option><option>المَسَد</option><option>النَّصر</option><option>الكافرون</option><option>الفاتحة</option></select></div>
+                    <div class="form-field"><label class="form-field__label">آية رقم</label><select class="form-control"><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></div>
+                    <div class="form-field"><label class="form-field__label">عدد الأسطر (الهدف اليومي)</label><input class="form-control" type="text" placeholder="" /></div>
+                    <div class="form-field"><label class="form-field__label">مجموعة التقييم</label><select class="form-control"><option></option></select></div>
+                    <div class="form-field"><label class="form-field__label">إتجاه الحفظ</label><select class="form-control"><option selected>الناس إلى الفاتحة</option><option>الفاتحة إلى الناس</option></select></div>
+                  </div></div>
+                </div>
+                <hr class="form-divider" />
+
+                <div class="edu-row">
+                  <div class="edu-check-col"><label class="edu-check"><input type="checkbox" /><span class="check-gold">التثبيت</span></label></div>
+                  <div class="edu-fields"><div class="edu-grid">
+                    <div class="form-field"><label class="form-field__label">يبدأ التثبيت من سورة</label><select class="form-control"><option selected>النَّاس</option><option>الفَلَق</option><option>الإخلاص</option><option>المَسَد</option><option>النَّصر</option><option>الكافرون</option><option>الفاتحة</option></select></div>
+                    <div class="form-field"><label class="form-field__label">آية رقم</label><select class="form-control"><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></div>
+                    <div class="edu-spacer"></div>
+                    <div class="form-field"><label class="form-field__label">إتجاه التثبيت</label><select class="form-control"><option selected>الناس إلى الفاتحة</option><option>الفاتحة إلى الناس</option></select></div>
+                    <div class="form-field"><label class="form-field__label">مجموعة التقييم</label><select class="form-control"><option></option></select></div>
+                    <div class="form-field"><label class="form-field__label">عدد الأوجه (الهدف اليومي)</label><input class="form-control" type="text" placeholder="" /></div>
+                  </div></div>
+                </div>
+                <hr class="form-divider" />
+
+                <div class="edu-row">
+                  <div class="edu-check-col"><label class="edu-check"><input type="checkbox" /><span class="check-gold">المراجعة</span></label></div>
+                  <div class="edu-fields"><div class="edu-grid">
+                    <div class="form-field"><label class="form-field__label">نوع المراجعة</label><select class="form-control"><option selected>تلقائي</option><option>يدوي</option></select></div>
+                    <div class="form-field"><label class="form-field__label">مجموعة التقييم</label><select class="form-control"><option></option></select></div>
+                    <div class="form-field"><label class="form-field__label">عدد الأوجه (الهدف اليومي)</label><input class="form-control" type="text" placeholder="" /></div>
+                    <div class="form-field"><label class="form-field__label">إتجاه المراجعة</label><select class="form-control"><option selected>الفاتحة إلى الناس</option><option>الناس إلى الفاتحة</option></select></div>
+                    <div class="form-field"><label class="form-field__label">من سورة</label><select class="form-control"><option>النَّاس</option><option>الفَلَق</option><option>الإخلاص</option><option>المَسَد</option><option>النَّصر</option><option>الكافرون</option><option selected>الفاتحة</option></select></div>
+                    <div class="form-field"><label class="form-field__label">آية رقم</label><select class="form-control"><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></div>
+                    <div class="form-field"><label class="form-field__label">إلى سورة</label><select class="form-control"><option selected>النَّاس</option><option>الفَلَق</option><option>الإخلاص</option><option>المَسَد</option><option>النَّصر</option><option>الكافرون</option><option>الفاتحة</option></select></div>
+                    <div class="form-field"><label class="form-field__label">آية رقم</label><select class="form-control"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option selected>6</option></select></div>
+                    <div class="form-field"><label class="form-field__label">يبدأ اليوم من سورة</label><select class="form-control"><option selected>النَّاس</option><option>الفَلَق</option><option>الإخلاص</option><option>المَسَد</option><option>النَّصر</option><option>الكافرون</option><option>الفاتحة</option></select></div>
+                    <div class="form-field"><label class="form-field__label">آية رقم</label><select class="form-control"><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></div>
+                  </div></div>
+                </div>
+              </div>
+
+              <hr class="form-divider" />
+              <h3 class="form-section">معلومات إضافية</h3>
+              <div class="form-grid2">
+                <div class="form-field"><label class="form-field__label">السجل المدني / رقم الإقامة</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">البريد الإلكتروني</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">الجنسية</label><select class="form-control"><option selected>سعودي</option><option>غير سعودي</option></select></div>
+                <div class="form-field"><label class="form-field__label">تاريخ الميلاد</label><div class="date-input"><input class="form-control" type="text" placeholder="يوم/شهر/سنة" /><svg class="cal-icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg></div></div>
+                <div class="form-field"><label class="form-field__label">الحي</label><input class="form-control" type="text" placeholder="" /></div>
+                <div class="form-field"><label class="form-field__label">رابط موقع البيت (رابط خريطة قوقل)</label><input class="form-control" type="text" placeholder="" /></div>
+              </div>
+              <label class="edu-check check-transport"><input type="checkbox" /><span class="check-gold">الطالب مشترك بالنقل</span></label>
+
+              <div class="form-actions">
+                <button class="btn-pill btn-teal" id="sf-submit">إضافة</button>
+                <button class="btn-pill btn-dark" id="sf-cancel">رجوع</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== الدورات ===== -->
+        <section class="view" id="view-courses" hidden>
+          <div id="course-list">
+            <div class="card-block">
+              <div class="panelhead">
+                <h2 class="panelhead__title">الدورات الدراسية</h2>
+                <div class="panelhead__actions">
+                  <button class="btn-pill btn-teal" id="btn-add-course">إضافة دورة دراسية</button>
+                </div>
+              </div>
+              <div class="tbl-scroll">
+                <table class="tbl tbl--courses">
+                  <thead>
+                    <tr>
+                      <th class="col-idx">#</th>
+                      <th class="col-name">العنوان</th>
+                      <th>عدد الطلاب</th>
+                      <th>عدد المعلمين</th>
+                      <th>تاريخ البداية</th>
+                      <th>تاريخ النهاية</th>
+                      <th>عدد الأسابيع</th>
+                      <th>عدد الأيام</th>
+                      <th>النشاط</th>
+                      <th>الإجراءات</th>
+                    </tr>
+                  </thead>
+                  <tbody id="courses-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div id="course-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title" id="crs-title">إضافة دورة دراسية</h2>
+              <div class="form-grid3">
+                <div class="form-field">
+                  <label class="form-field__label">عنوان الدورة الدراسية</label>
+                  <input class="form-control" id="crs-name" type="text" />
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label">تاريخ البداية</label>
+                  <div class="date-input"><input class="form-control" id="crs-start" type="text" placeholder="يوم/شهر/سنة" /><svg class="cal-icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg></div>
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label">تاريخ النهاية</label>
+                  <div class="date-input"><input class="form-control" id="crs-end" type="text" placeholder="يوم/شهر/سنة" /><svg class="cal-icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg></div>
+                </div>
+              </div>
+
+              <h3 class="days-label">ايام الدراسة</h3>
+              <div class="days-grid">
+                <label class="day-item"><span>السبت</span><input type="checkbox" class="day-check" /></label>
+                <label class="day-item"><span>الأحد</span><input type="checkbox" class="day-check" /></label>
+                <label class="day-item"><span>الإثنين</span><input type="checkbox" class="day-check" /></label>
+                <label class="day-item"><span>الثلاثاء</span><input type="checkbox" class="day-check" /></label>
+                <label class="day-item"><span>الأربعاء</span><input type="checkbox" class="day-check" /></label>
+                <label class="day-item"><span>الخميس</span><input type="checkbox" class="day-check" /></label>
+                <label class="day-item"><span>الجمعة</span><input type="checkbox" class="day-check" /></label>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn-pill btn-teal" id="crs-submit">إضافة</button>
+                <button class="btn-pill btn-dark" id="crs-cancel">رجوع</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== معايير التحكيم ===== -->
+        <section class="view" id="view-criteria" hidden>
+          <div id="criteria-list">
+            <div class="card-block">
+              <div class="panelhead">
+                <h2 class="panelhead__title">معايير التحكيم</h2>
+                <div class="panelhead__actions">
+                  <button class="btn-pill btn-teal" id="btn-add-criteria">إضافة معيار تحكم</button>
+                </div>
+              </div>
+              <div class="tbl-scroll">
+                <table class="tbl tbl--criteria">
+                  <thead>
+                    <tr>
+                      <th class="col-idx">#</th>
+                      <th class="col-name">العنوان</th>
+                      <th>الخطأ</th>
+                      <th>التنبيه</th>
+                      <th>التردد</th>
+                      <th>التجويد</th>
+                      <th>إجمالي درجة السؤال الواحد</th>
+                      <th>الإجراءات</th>
+                    </tr>
+                  </thead>
+                  <tbody id="criteria-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div id="criteria-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة معيار تحكم</h2>
+              <div class="form-field">
+                <label class="form-field__label">العنوان</label>
+                <input class="form-control" id="cr-title" type="text" placeholder="العنوان" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label">إجمالي درجة السؤال الواحد</label>
+                <input class="form-control" id="cr-total" type="text" placeholder="إجمالي درجة السؤال الواحد" />
+              </div>
+
+              <div class="crit-row">
+                <div class="crit-check-col"><label class="edu-check"><input type="checkbox" class="crit-toggle" data-target="cr-khata" /><span class="check-teal">الخطأ</span></label></div>
+                <div class="crit-fields"><div class="form-field"><label class="form-field__label">مقدار خصم الخطأ</label><input class="form-control" id="cr-khata" type="text" placeholder="مقدار خصم الخطأ" disabled /></div></div>
+              </div>
+              <div class="crit-row">
+                <div class="crit-check-col"><label class="edu-check"><input type="checkbox" class="crit-toggle" data-target="cr-tanbeeh" /><span class="check-gold">التنبيه</span></label></div>
+                <div class="crit-fields"><div class="form-field"><label class="form-field__label">مقدار خصم التنبيه</label><input class="form-control" id="cr-tanbeeh" type="text" placeholder="مقدار خصم التنبيه" disabled /></div></div>
+              </div>
+              <div class="crit-row">
+                <div class="crit-check-col"><label class="edu-check"><input type="checkbox" class="crit-toggle" data-target="cr-taraddod" /><span class="check-gold">التردد</span></label></div>
+                <div class="crit-fields"><div class="form-field"><label class="form-field__label">مقدار خصم التردد</label><input class="form-control" id="cr-taraddod" type="text" placeholder="مقدار خصم التردد" disabled /></div></div>
+              </div>
+              <div class="crit-row">
+                <div class="crit-check-col"><label class="edu-check"><input type="checkbox" class="crit-toggle" data-target="cr-tajweed" /><span class="check-gold">التجويد</span></label></div>
+                <div class="crit-fields"><div class="form-field"><label class="form-field__label">مقدار خصم التجويد</label><input class="form-control" id="cr-tajweed" type="text" placeholder="مقدار خصم التجويد" disabled /></div></div>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn-pill btn-teal" id="cr-submit">إضافة</button>
+                <button class="btn-pill btn-dark" id="cr-cancel">رجوع</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        
+        <!-- ===== اتجاه المراجعة ===== -->
+        <section class="view" id="view-reviewdir" hidden>
+          <div class="searchbar searchbar--filters">
+            <button class="searchbar__btn">بحث</button>
+            <input class="searchbar__input" type="text" placeholder="البحث" />
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <div class="msel" data-msel-label="المرحلة الدراسية" data-msel-items="stages"></div>
+            <div class="msel" data-msel-label="الأجزاء المحفوظة" data-msel-items="juz" data-msel-unit="جزء"></div>
+          </div>
+          <h2 class="quick-title">اتجاه المراجعة</h2>
+          <div class="card-block">
+            <div class="tabs">
+              <div class="tab is-active" data-tab="part">الطلاب المشاركين في الفصل الصيفي 1448</div>
+              <div class="tab" data-tab="all">جميع الطلاب</div>
+            </div>
+            <hr class="tabs-divider" />
+            <h3 class="students-heading">الطلاب</h3>
+            <div class="tbl-scroll">
+              <table class="tbl tbl--dir">
+                <thead><tr><th class="col-check"><input type="checkbox" class="head-check" /></th><th>إسم الطالب</th><th>الحلقة</th><th>اتجاه المراجعة</th><th>الإجراءات</th></tr></thead>
+                <tbody id="reviewdir-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+        <!-- ===== اتجاه الحفظ ===== -->
+        <section class="view" id="view-memdir" hidden>
+          <div class="searchbar searchbar--filters">
+            <button class="searchbar__btn">بحث</button>
+            <input class="searchbar__input" type="text" placeholder="البحث" />
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <div class="msel" data-msel-label="المرحلة الدراسية" data-msel-items="stages"></div>
+            <div class="msel" data-msel-label="الأجزاء المحفوظة" data-msel-items="juz" data-msel-unit="جزء"></div>
+          </div>
+          <h2 class="quick-title">اتجاه الحفظ</h2>
+          <div class="card-block">
+            <div class="tabs">
+              <div class="tab is-active" data-tab="part">الطلاب المشاركين في الفصل الصيفي 1448</div>
+              <div class="tab" data-tab="all">جميع الطلاب</div>
+            </div>
+            <hr class="tabs-divider" />
+            <h3 class="students-heading">الطلاب</h3>
+            <div class="tbl-scroll">
+              <table class="tbl tbl--dir">
+                <thead><tr><th class="col-check"><input type="checkbox" class="head-check" /></th><th>إسم الطالب</th><th>الحلقة</th><th>اتجاه الحفظ</th><th>الإجراءات</th></tr></thead>
+                <tbody id="memdir-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+        <!-- ===== مقرر المراجعة ===== -->
+        <section class="view" id="view-reviewcurr" hidden>
+          <div class="searchbar searchbar--filters">
+            <button class="searchbar__btn">بحث</button>
+            <input class="searchbar__input" type="text" placeholder="البحث" />
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <div class="msel" data-msel-label="المرحلة الدراسية" data-msel-items="stages"></div>
+            <div class="msel" data-msel-label="الأجزاء المحفوظة" data-msel-items="juz" data-msel-unit="جزء"></div>
+          </div>
+          <h2 class="quick-title">مقرر المراجعة</h2>
+          <div class="card-block">
+            <div class="tabs">
+              <div class="tab is-active" data-tab="part">الطلاب المشاركين في الفصل الصيفي 1448</div>
+              <div class="tab" data-tab="all">جميع الطلاب</div>
+            </div>
+            <hr class="tabs-divider" />
+            <h3 class="students-heading">الطلاب</h3>
+            <div class="tbl-scroll">
+              <table class="tbl tbl--rcurr">
+                <thead><tr><th class="col-check"><input type="checkbox" class="head-check" /></th><th>إسم الطالب</th><th>نوع المراجعة</th><th>بداية المراجعة</th><th>نهاية المراجعة</th><th>اتجاه المراجعة</th><th>المراجعة تبدأ اليوم من</th><th>المستوى التعليمي</th><th>هدف المراجعة</th><th>مجموعة التقييم</th><th>الإجراءات</th></tr></thead>
+                <tbody id="reviewcurr-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+        <!-- ===== مقرر الحفظ ===== -->
+        <section class="view" id="view-memcurr" hidden>
+          <div class="searchbar searchbar--filters">
+            <button class="searchbar__btn">بحث</button>
+            <input class="searchbar__input" type="text" placeholder="البحث" />
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <div class="msel" data-msel-label="المرحلة الدراسية" data-msel-items="stages"></div>
+            <div class="msel" data-msel-label="الأجزاء المحفوظة" data-msel-items="juz" data-msel-unit="جزء"></div>
+          </div>
+          <h2 class="quick-title">مقرر الحفظ</h2>
+          <div class="card-block">
+            <div class="tabs">
+              <div class="tab is-active" data-tab="part">الطلاب المشاركين في الفصل الصيفي 1448</div>
+              <div class="tab" data-tab="all">جميع الطلاب</div>
+            </div>
+            <hr class="tabs-divider" />
+            <h3 class="students-heading">الطلاب</h3>
+            <div class="tbl-scroll">
+              <table class="tbl tbl--mcurr">
+                <thead><tr><th class="col-check"><input type="checkbox" class="head-check" /></th><th>إسم الطالب</th><th>بداية الحفظ</th><th>اتجاه الحفظ</th><th>المستوى التعليمي</th><th>اعتماد مقرر الحفظ</th><th>مجموعة التقييم</th><th>الإجراءات</th></tr></thead>
+                <tbody id="memcurr-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+        <!-- ===== توزيع الطلاب ===== -->
+        <section class="view" id="view-distribution" hidden>
+          <div class="searchbar searchbar--filters">
+            <button class="searchbar__btn">بحث</button>
+            <input class="searchbar__input" type="text" placeholder="البحث" />
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <div class="msel" data-msel-label="المرحلة الدراسية" data-msel-items="stages"></div>
+            <div class="msel" data-msel-label="الأجزاء المحفوظة" data-msel-items="juz" data-msel-unit="جزء"></div>
+          </div>
+          <h2 class="quick-title">توزيع الطلاب في الحلقات</h2>
+          <div class="dist-layout">
+            <div class="dist-main">
+              <div class="card-block">
+                <div class="tabs">
+              <div class="tab is-active" data-tab="part">الطلاب المشاركين في دورة الفصل الصيفي 1448</div>
+              <div class="tab" data-tab="all">جميع الطلاب</div>
+            </div>
+            <hr class="tabs-divider" />
+                <div class="dist-head">
+                  <h3 class="dist-head__title">الحلقات</h3>
+                  <button class="pill-count" id="dist-nocircle"><span class="badge">0</span> طلاب بدون حلقة</button>
+                </div>
+                <div class="dist-grid" id="dist-grid"></div>
+              </div>
+            </div>
+            <div class="side-panel" id="dist-side" hidden>
+              <div class="side-panel__head"><span class="badge">0</span> طلاب بدون حلقة</div>
+              <input type="text" placeholder="البحث..." />
+              <select><option>القيم...</option></select>
+              <div class="side-panel__empty">لا يوجد طلاب في هذه الحلقة</div>
+            </div>
+          </div>
+        </section>
+        <!-- ===== المستويات التعليمية ===== -->
+        <section class="view" id="view-levels" hidden>
+          <div class="searchbar searchbar--filters">
+            <button class="searchbar__btn">بحث</button>
+            <input class="searchbar__input" type="text" placeholder="البحث" />
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <div class="msel" data-msel-label="المرحلة الدراسية" data-msel-items="stages"></div>
+            <div class="msel" data-msel-label="الأجزاء المحفوظة" data-msel-items="juz" data-msel-unit="جزء"></div>
+          </div>
+          <div class="period-filters">
+            <button class="period-btn is-active">الكل</button>
+            <button class="period-btn">اليوم</button>
+            <button class="period-btn">آخر 5 أيام</button>
+            <button class="period-btn">آخر شهر</button>
+            <button class="period-btn">آخر 3 أشهر</button>
+            <button class="period-btn">آخر سنة</button>
+          </div>
+          <div class="quick-head">
+            <button class="pill-count" id="lvl-manage" style="gap:8px"><img src="../assets/img/logo.png" alt="" style="height:16px;width:auto" /> إدارة المستويات التعليمية</button>
+            <h2 class="quick-title" style="flex:1">توزيع الطلاب على المستويات التعليمية</h2>
+          </div>
+          <div class="dist-layout">
+            <div class="dist-main">
+              <div class="card-block">
+                <div class="tabs">
+              <div class="tab is-active" data-tab="part">الطلاب المشاركين في الفصل الصيفي 1448</div>
+              <div class="tab" data-tab="all">جميع الطلاب</div>
+            </div>
+            <hr class="tabs-divider" />
+                <div class="levels-row">
+                  <h3 class="lvl-title">المستويات التعليمية</h3>
+                  <button class="pill-count" id="lvl-nolevel"><span class="badge">100</span> طلاب بدون مستوى تعليمي</button>
+                </div>
+              </div>
+            </div>
+            <div class="side-panel" id="lvl-side" hidden>
+              <div class="side-panel__head"><span class="badge">100</span> طلاب بدون مستوى تعليمي</div>
+              <input type="text" placeholder="البحث..." />
+              <select><option>القيم...</option></select>
+              <div id="lvl-side-list"></div>
+            </div>
+          </div>
+        <!-- ===== إضافة مستوى تعليمي ===== -->
+        <div id="level-form" hidden>
+          <div class="card-block form-card">
+            <h2 class="form-title">إضافة مستوى تعليمي جديد</h2>
+            <div class="form-field"><label class="form-field__label">اسم المستوى التعليمي</label><input class="form-control" type="text" /></div>
+            <div class="crit-row">
+              <div class="crit-check-col"><label class="edu-check"><input type="checkbox" class="crit-toggle" data-target="lvl-hifz" /><span class="check-gold">الحفظ</span></label></div>
+              <div class="crit-fields"><div class="form-field"><label class="form-field__label">عدد الأسطر (الهدف اليومي)</label><input class="form-control" id="lvl-hifz" type="text" disabled /></div></div>
+            </div>
+            <div class="crit-row">
+              <div class="crit-check-col"><label class="edu-check"><input type="checkbox" class="crit-toggle" data-target="lvl-tasbeet" /><span class="check-gold">التثبيت</span></label></div>
+              <div class="crit-fields"><div class="form-field"><label class="form-field__label">عدد الأوجه (الهدف اليومي)</label><input class="form-control" id="lvl-tasbeet" type="text" disabled /></div></div>
+            </div>
+            <div class="crit-row">
+              <div class="crit-check-col"><label class="edu-check"><input type="checkbox" class="crit-toggle" data-target="lvl-review" /><span class="check-gold">المراجعة</span></label></div>
+              <div class="crit-fields"><div class="form-field"><label class="form-field__label">عدد الأوجه (الهدف اليومي)</label><input class="form-control" id="lvl-review" type="text" disabled /></div></div>
+            </div>
+            <div class="form-actions"><button class="btn-pill btn-teal" id="lvlf-add">أضف</button><button class="btn-pill btn-dark" id="lvlf-back">رجوع</button></div>
+          </div>
+        </div>
+        </section>
+
+        
+        <!-- ===== متابعة التسجيل اليومي ===== -->
+        <section class="view" id="view-regdaily" hidden>
+          <div class="searchbar searchbar--filters">
+            <button class="searchbar__btn">بحث</button>
+            <input class="searchbar__input" type="text" placeholder="البحث باسم المعلم" />
+            <select class="searchbar__select"><option>الخميس</option></select>
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <select class="searchbar__select"><option>الفصل الصيفي 1448</option></select>
+          </div>
+          <h2 class="reg-title">متابعة تسجيل اليوم <span class="hl">الخميس</span> <span class="hl">2026-08-13</span></h2>
+          <div id="reg-daily-body"></div>
+        </section>
+        <!-- ===== متابعة التسجيل الأسبوعي ===== -->
+        <section class="view" id="view-regweekly" hidden>
+          <div class="searchbar searchbar--filters">
+            <button class="searchbar__btn">بحث</button>
+            <input class="searchbar__input" type="text" placeholder="البحث باسم المعلم" />
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <select class="searchbar__select"><option>الفصل الصيفي 1448</option></select>
+          </div>
+          <h2 class="reg-title">متابعة التسجيل الأسبوعي</h2>
+          <div id="reg-weekly-body"></div>
+        </section>
+
+        
+        <!-- ===== الإختبارات الفصلية ===== -->
+        <section class="view" id="view-exams" hidden>
+          <div id="exams-list">
+            <div class="card-block">
+              <div class="panelhead">
+                <h2 class="panelhead__title">الإختبار الفصلي</h2>
+                <div class="panelhead__actions">
+                  <button class="btn-pill btn-teal" id="btn-add-exam">إضافة إختبار فصلي</button>
+                </div>
+              </div>
+              <div class="tbl-scroll">
+                <table class="tbl tbl--exams">
+                  <thead>
+                    <tr>
+                      <th class="col-idx">#</th>
+                      <th class="col-name">عنوان الإختبار الفصلي</th>
+                      <th>معيار التحكيم</th>
+                      <th>مجموعة التقييم</th>
+                      <th>المعلمين</th>
+                      <th>الطلاب</th>
+                      <th>تاريخ البداية</th>
+                      <th>تاريخ النهاية</th>
+                      <th>الإجراءات</th>
+                    </tr>
+                  </thead>
+                  <tbody id="exams-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div id="exams-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة إختبار فصلي</h2>
+              <div class="form-field">
+                <label class="form-field__label">عنوان الإختبار الفصلي</label>
+                <input class="form-control" type="text" placeholder="الفصل الصيفي 1448" />
+              </div>
+              <div class="form-grid2">
+                <div class="form-field">
+                  <label class="form-field__label">معيار التحكيم</label>
+                  <select class="form-control"><option>المعيار الأساسي</option></select>
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label">مجموعة التقييم</label>
+                  <select class="form-control"><option>الافتراضي</option></select>
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label">تاريخ البداية</label>
+                  <div class="date-input"><input class="form-control" type="text" placeholder="يوم/شهر/سنة" /><svg class="cal-icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg></div>
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label">تاريخ النهاية</label>
+                  <div class="date-input"><input class="form-control" type="text" placeholder="يوم/شهر/سنة" /><svg class="cal-icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg></div>
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label">إجمالي عدد الأسئلة</label>
+                  <input class="form-control" type="text" placeholder="٣" />
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label">عدد الأسطر لكل مقطع</label>
+                  <input class="form-control" type="text" placeholder="١٥" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label class="form-field__label">درجة النجاح</label>
+                <input class="form-control" type="text" placeholder="٨٥" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label">معلمي الترشيح</label>
+                <select class="form-control cat-listbox" id="ex-nominees" multiple size="5"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-field__label">معلمي الإختبار</label>
+                <select class="form-control cat-listbox" id="ex-examiners" multiple size="5"></select>
+              </div>
+              <div class="form-actions">
+                <button class="btn-pill btn-teal" id="ex-submit">إضافة</button>
+                <button class="btn-pill btn-dark" id="ex-cancel">رجوع</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        
+        <!-- ===== المجموعات ===== -->
+        <section class="view" id="view-groups" hidden>
+          <div class="searchbar searchbar--filters" id="groups-filters"></div>
+          <div class="card-block">
+            <div class="tabs">
+              <div class="tab is-active" data-gtab="nominated">الطلاب المرشحين <span class="tab-badge">0</span></div>
+              <div class="tab" data-gtab="approved">الطلاب المعتمدين <span class="tab-badge">141</span></div>
+              <div class="tab" data-gtab="examined">الطلاب المختبرين <span class="tab-badge">121</span></div>
+            </div>
+            <hr class="tabs-divider" />
+            <div class="groups-head">
+              <h3 class="groups-title" id="groups-title"></h3>
+              <div class="groups-export">
+                <button class="btn-pill btn-orange-outline"><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7z"/><path d="M14 3v5h5"/></svg>تصدير PDF</button>
+                <button class="btn-pill btn-green-outline"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8l6 8M15 8l-6 8"/></svg>تصدير Excel</button>
+              </div>
+            </div>
+            <div class="groups-actions">
+              <button class="btn-pill btn-teal">ترشيح الطلاب</button>
+              <button class="btn-pill btn-dark">رجوع</button>
+            </div>
+            <div class="tbl-scroll">
+              <table class="tbl tbl--groups">
+                <thead id="groups-thead"></thead>
+                <tbody id="groups-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        
+        <!-- ===== المسارات ===== -->
+        <section class="view" id="view-paths" hidden>
+          <div id="paths-list">
+            <div class="card-block">
+              <div class="panelhead">
+                <h2 class="panelhead__title">المسارات</h2>
+                <div class="panelhead__actions">
+                  <button class="btn-pill btn-teal" id="btn-add-path">إضافة مسار</button>
+                </div>
+              </div>
+              <table class="tbl tbl--paths">
+                <thead>
+                  <tr>
+                    <th class="col-idx">#</th>
+                    <th class="col-name">عنوان المسار</th>
+                    <th>الإتجاه</th>
+                    <th>عدد الفروع</th>
+                    <th>الإجراءات</th>
+                  </tr>
+                </thead>
+                <tbody id="paths-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- إضافة مسار -->
+          <div id="path-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة مسار</h2>
+              <div class="form-field">
+                <label class="form-field__label">عنوان المسار</label>
+                <input class="form-control" type="text" placeholder="عنوان المسار" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label">إتجاه المسار</label>
+                <select class="form-control"><option>النَّاس إلى الفَاتِحَة</option><option>الفَاتِحَة إلى النَّاس</option></select>
+              </div>
+              <div class="form-actions">
+                <button class="btn-pill btn-teal" id="pf-next">التالي (الفروع)</button>
+                <button class="btn-pill btn-dark" id="pf-back">رجوع</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- إضافة فرع للمسار -->
+          <div id="branch-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة فرع <span class="hl">للمسار</span> .</h2>
+              <div class="form-field">
+                <label class="form-field__label">عنوان الفرع</label>
+                <input class="form-control" type="text" placeholder="عنوان الفرع" />
+              </div>
+              <div class="form-grid4">
+                <div class="form-field"><label class="form-field__label">من سورة</label><select class="form-control"><option selected>النَّاس</option><option>الفَلَق</option><option>الإخلاص</option><option>المَسَد</option><option>الفَاتِحَة</option></select></div>
+                <div class="form-field"><label class="form-field__label">آية رقم</label><select class="form-control"><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></div>
+                <div class="form-field"><label class="form-field__label">إلى سورة</label><select class="form-control"><option>النَّاس</option><option>الفَلَق</option><option>الإخلاص</option><option>المَسَد</option><option selected>الفَاتِحَة</option></select></div>
+                <div class="form-field"><label class="form-field__label">آية رقم</label><select class="form-control"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option selected>7</option></select></div>
+              </div>
+              <div class="form-grid2">
+                <div class="form-field"><label class="form-field__label">إجمالي عدد الأسئلة</label><input class="form-control" type="text" placeholder="٣" /></div>
+                <div class="form-field"><label class="form-field__label">عدد الأسطر لكل مقطع</label><input class="form-control" type="text" placeholder="١٥" /></div>
+                <div class="form-field"><label class="form-field__label">معيار التحكيم</label><select class="form-control"><option>المعيار الأساسي</option></select></div>
+                <div class="form-field"><label class="form-field__label">مجموعة التقييم</label><select class="form-control"><option>الافتراضي</option></select></div>
+              </div>
+              <div class="form-field">
+                <label class="form-field__label">درجة النجاح</label>
+                <input class="form-control" type="text" placeholder="٨٥" />
+              </div>
+              <div class="form-actions">
+                <button class="btn-pill btn-teal" id="bf-add">إضافة</button>
+                <button class="btn-pill btn-dark" id="bf-back">رجوع</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        
+        <!-- ===== سجل التحضير ===== -->
+        <section class="view" id="view-attrec" hidden>
+          <div class="searchbar searchbar--filters">
+            <input class="searchbar__input" type="text" placeholder="البحث باسم الطالب" />
+            <select class="searchbar__select"><option>الفصل الصيفي 1448</option></select>
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <button class="searchbar__btn">بحث</button>
+          </div>
+          <div class="att-rec-head">
+            <h2 class="att-rec-title">سجل التحضير</h2>
+            <button class="btn-pill btn-export"><svg viewBox="0 0 24 24"><path d="M12 3v12M8 11l4 4 4-4M5 21h14"/></svg>تصدير</button>
+          </div>
+          <div class="week-btns"><button class="week-btn">1</button><button class="week-btn">2</button><button class="week-btn">3</button><button class="week-btn">4</button><button class="week-btn">5</button><button class="week-btn is-active">6</button><button class="week-btn">7</button></div>
+          <div class="card-block">
+            <div class="tbl-scroll">
+              <table class="tbl tbl--attrec">
+                <thead><tr><th class="col-check"><input type="checkbox" class="head-check" /></th><th class="col-name">إسم الطالب</th><th>الأحد<span>08-09</span></th><th>الاثنين<span>08-10</span></th><th>الثلاثاء<span>08-11</span></th><th>الأربعاء<span>08-12</span></th><th>الخميس<span>08-13</span></th><th>إجمالي الحضور</th><th>إجمالي الغياب</th><th>إجمالي الإستئذان</th><th>إجمالي التأخر</th><th>إجمالي بدون تحضير</th></tr></thead>
+                <tbody id="attrec-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+        <!-- ===== تحضير اليوم ===== -->
+        <section class="view" id="view-today" hidden>
+          <div class="searchbar searchbar--filters">
+            <button class="searchbar__btn">بحث</button>
+            <select class="searchbar__select"><option>الخميس</option></select>
+            <div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div>
+            <select class="searchbar__select"><option>الفصل الصيفي 1448</option></select>
+            <input class="searchbar__input" type="text" placeholder="البحث باسم الطالب" />
+          </div>
+          <h2 class="att-title">تحضير اليوم <span class="hl">الخميس 08-13</span></h2>
+          <div class="att-actions">
+            <button class="btn-pill btn-dk-outline">تسجيل اليوم كإجازة</button>
+            <button class="btn-pill btn-gold-outline">تسجيل الغياب التلقائي لليوم الحالي</button>
+            <button class="btn-pill btn-green-outline">تسجيل الحضور التلقائي لليوم الحالي</button>
+            <button class="btn-pill btn-export"><svg viewBox="0 0 24 24"><path d="M12 3v12M8 11l4 4 4-4M5 21h14"/></svg>تصدير</button>
+          </div>
+          <div class="att-counters" id="today-counters"></div>
+          <div class="card-block">
+            <h3 class="att-list-title" id="today-list-title">الحضور</h3>
+            <div class="tbl-scroll">
+              <table class="tbl">
+                <thead><tr><th class="col-idx">#</th><th class="col-name">إسم الطالب</th><th>الحلقة</th><th>المعلم</th><th>تحديث حالة الحضور</th></tr></thead>
+                <tbody id="today-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        
+        <!-- ===== المستخدمين ===== -->
+        <section class="view" id="view-users" hidden>
+          <div id="users-list">
+            <div class="card-block">
+              <div class="panelhead">
+                <h2 class="panelhead__title">المستخدمين</h2>
+                <div class="panelhead__actions">
+                  <button class="btn-pill btn-teal" id="btn-add-user">إضافة مستخدم</button>
+                  <button class="btn-pill btn-green" id="btn-invite-user">دعوة مستخدم</button>
+                  <button class="btn-pill btn-teal-outline" id="btn-roles">الأدوار</button>
+                </div>
+              </div>
+              <table class="tbl tbl--users">
+                <thead>
+                  <tr>
+                    <th class="col-idx">#</th>
+                    <th class="col-name">الإسم</th>
+                    <th>الأدوار</th>
+                    <th>الحالة</th>
+                    <th>الإجراءات</th>
+                  </tr>
+                </thead>
+                <tbody id="users-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="user-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة مستخدم</h2>
+              <h3 class="form-section">البيانات الشخصية</h3>
+              <div class="form-grid2">
+                <div class="form-field"><label class="form-field__label">الإسم الأول</label><input class="form-control" type="text" /></div>
+                <div class="form-field"><label class="form-field__label">الإسم الأخير</label><input class="form-control" type="text" /></div>
+                <div class="form-field"><label class="form-field__label">البريد الإلكتروني</label><input class="form-control form-control--filled" type="text" value="almanar1435@gmail.com" /></div>
+                <div class="form-field"><label class="form-field__label">رقم الهاتف</label><input class="form-control" type="text" /></div>
+                <div class="form-field"><label class="form-field__label">كلمة المرور</label><input class="form-control form-control--filled" type="password" value="1234567" /></div>
+                <div class="form-field"><label class="form-field__label">تأكيد كلمة المرور</label><input class="form-control" type="password" /></div>
+              </div>
+              <div class="user-check-row"><label class="uc-item"><input type="checkbox" class="uc-check" checked /><span>تفعيل الحساب</span></label></div>
+              <h4 class="section-sub">الأدوار</h4>
+              <div class="user-roles-row" id="user-roles"></div>
+              <div class="form-actions">
+                <button class="btn-pill btn-teal" id="uf-submit">إضافة</button>
+                <button class="btn-pill btn-dark" id="uf-cancel">رجوع</button>
+              </div>
+            </div>
+          </div>
+          <!-- ===== الأدوار (قائمة) ===== -->
+          <div id="roles-list" hidden>
+            <div class="card-block">
+              <div class="panelhead">
+                <h2 class="panelhead__title">الأدوار</h2>
+                <div class="panelhead__actions">
+                  <button class="btn-pill btn-teal" id="btn-add-role">إضافة دور</button>
+                  <button class="btn-pill btn-dark" id="roles-back">رجوع</button>
+                </div>
+              </div>
+              <table class="tbl"><thead><tr><th class="col-idx">#</th><th class="col-name">الإسم</th><th>الإجراءات</th></tr></thead>
+              <tbody><tr><td colspan="3" class="tbl-empty">لا توجد بيانات مسجلة</td></tr></tbody></table>
+            </div>
+          </div>
+
+          <!-- ===== إضافة دور (مصفوفة الصلاحيات) ===== -->
+          <div id="role-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة دور</h2>
+              <div class="form-field"><label class="form-field__label">اسم الدور</label><input class="form-control" type="text" placeholder="اسم الدور" /></div>
+              <div class="role-matrix" id="role-matrix"></div>
+              <div class="form-actions"><button class="btn-pill btn-teal" id="rf-save">حفظ</button><button class="btn-pill btn-dark" id="rf-back">رجوع</button></div>
+            </div>
+          </div>
+
+          <!-- ===== دعوة مستخدم ===== -->
+          <div id="invite-user-page" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">دعوة مستخدم</h2>
+              <p class="invite-note">يمكنك دعوة مستخدم جديد إلى المدرسة بإعطاء البريد الإلكتروني وصلاحيات الوصول إلى البيانات.<br />سيتم تنويه المستخدم بالبريد الإلكتروني الذي حددته لتسجيل الدخول إلى النظام.</p>
+              <div class="form-field">
+                <label class="form-field__label">البريد الإلكتروني</label>
+                <div class="invite-email"><input class="form-control" type="text" /><span class="invite-refresh"><svg viewBox="0 0 24 24"><path d="M20 11a8.1 8.1 0 0 0-15.5-2M4 4v5h5"/><path d="M4 13a8.1 8.1 0 0 0 15.5 2M20 20v-5h-5"/></svg></span></div>
+              </div>
+              <div class="perm-header"><span class="p-title">صلاحيات تسجيل الإنجاز</span><a class="p-all" href="#">اختيار الكل</a></div>
+              <div class="perm-grid"><label class="perm-item"><input type="checkbox" /><span>تعديل إتجاه مقرر المراجعة</span></label><label class="perm-item"><input type="checkbox" /><span>حذف هدف مقرر المراجعة</span></label><label class="perm-item"><input type="checkbox" /><span>حذف هدف الحفظ الجديد</span></label><label class="perm-item"><input type="checkbox" /><span>حذف هدف التثبيت</span></label><label class="perm-item"><input type="checkbox" /><span>تعديل بداية الطالب في مقرر التثبيت</span></label><label class="perm-item"><input type="checkbox" /><span>تعديل موضع بداية الحفظ</span></label></div>
+              <div class="perm-header"><span class="p-title">صلاحيات بيانات الطالب التعليمية</span><a class="p-all" href="#">اختيار الكل</a></div>
+              <div class="perm-grid"><label class="perm-item"><input type="checkbox" /><span>تحديث البيانات التعليمية للطالب</span></label></div>
+              <div class="perm-header"><span class="p-title">صلاحيات بيانات الطالب الشخصية</span><a class="p-all" href="#">اختيار الكل</a></div>
+              <div class="perm-grid"><label class="perm-item"><input type="checkbox" /><span>تحديث إسم الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث حلقة الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث المرحلة الدراسية للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث جوال الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث جوال ولي أمر الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث السجل المدني/رقم الإقامة للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث البريد الإلكتروني للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث جنسية الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث تاريخ ميلاد الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث الحي للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث رابط موقع البيت (رابط خريطة قوقل) الطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث اشتراك النقل للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث إرسال الإشعارات للطالب</span></label><label class="perm-item"><input type="checkbox" /><span>تحديث مستقبل الرسالة للطالب</span></label></div>
+              <div class="form-actions"><button class="btn-pill btn-teal" id="iu-submit">دعوة</button><button class="btn-pill btn-dark" id="iu-back">رجوع</button></div>
+            </div>
+          </div>
+        </section>
+
+        
+        <!-- ===== ملخص الحلقات ===== -->
+        <section class="view" id="view-charts" hidden>
+          <div class="searchbar searchbar--filters"><button class="searchbar__btn">بحث</button><select class="searchbar__select"><option>الفصل الصيفي 1448</option></select><div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div><div class="msel" data-msel-label="المرحلة الدراسية" data-msel-items="stages"></div></div>
+          <h2 class="quick-title">ملخص الحلقات</h2>
+          <div class="charts-grid" id="charts-grid"></div>
+        </section>
+        <!-- ===== البريد ===== -->
+        <section class="view" id="view-mail" hidden>
+          <div id="mail-list">
+            <div class="card-block">
+              <div class="panelhead">
+                <h2 class="panelhead__title">البريد</h2>
+                <div class="panelhead__actions"><button class="btn-pill btn-teal" id="mail-compose">رسالة</button></div>
+              </div>
+              <table class="tbl">
+                <thead><tr><th class="col-idx">#</th><th class="col-name">الرسالة</th><th>التفصيل</th><th>التاريخ آخر تحديث</th><th>الإجراءات</th></tr></thead>
+                <tbody></tbody>
+              </table>
+              <div class="tbl-empty">لا توجد بيانات مسجلة</div>
+            </div>
+          </div>
+          <div id="mail-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إرسال رسالة</h2>
+              <label class="form-field__label">نوع المستقبل:</label>
+              <div class="mail-radio-row">
+                <label class="mail-radio"><input type="radio" name="mrec" /> مستخدم</label>
+                <label class="mail-radio"><input type="radio" name="mrec" checked /> معلم</label>
+              </div>
+              <div class="form-field">
+                <div class="perm-header"><span class="p-title" style="color:var(--ink);font-weight:700;font-size:15px">المستقبل</span><a class="p-all" href="#">اختيار الكل</a></div>
+                <select class="form-control cat-listbox" id="mail-recipients" multiple size="5"></select>
+              </div>
+              <div class="form-field"><label class="form-field__label">الموضوع</label><input class="form-control" type="text" /></div>
+              <div class="form-field"><label class="form-field__label">النص</label><textarea class="form-control"></textarea></div>
+              <div class="form-actions"><button class="btn-pill btn-teal" id="mail-send">أرسل</button><button class="btn-pill btn-dark" id="mail-back">رجوع</button></div>
+            </div>
+          </div>
+        </section>
+        <!-- ===== النتائج ===== -->
+        <section class="view" id="view-results" hidden>
+          <div class="searchbar searchbar--filters"><button class="searchbar__btn">بحث</button><select class="searchbar__select"><option>مجموعة الإختبار</option></select><div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div><select class="searchbar__select"><option>المعلمون</option></select><select class="searchbar__select"><option>المسار</option></select><select class="searchbar__select"><option>الكل</option></select></div>
+          <div class="card-block">
+            <div class="tabs">
+              <div class="tab is-active">نتائج الإختبارات</div>
+              <div class="tab">نتائج الإختبارات الفصلية</div>
+            </div>
+            <hr class="tabs-divider" />
+            <div class="results-head">
+              <div class="results-head__right">
+                <h3 class="groups-title">نتائج الإختبارات</h3>
+                <button class="btn-pill btn-teal">إضافة نتيجة</button>
+              </div>
+              <div class="results-export">
+                <button class="btn-pill btn-green-outline"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8l6 8M15 8l-6 8"/></svg>تصدير Excel</button>
+                <button class="btn-pill btn-green-outline"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8l6 8M15 8l-6 8"/></svg>تصدير حسب Excel</button>
+                <button class="btn-pill btn-green-outline"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8l6 8M15 8l-6 8"/></svg>تصدير نتائج المسارات Excel</button>
+              </div>
+            </div>
+            <div class="tbl-scroll">
+              <table class="tbl tbl--results">
+                <thead><tr><th class="col-idx">#</th><th class="col-name">إسم الطالب</th><th>الحلقة</th><th>المعلم</th><th>معلم الإختبار</th><th>المسار / الفرع</th><th>الدرجة</th><th>التقدير</th><th>التاريخ</th><th>الإجراءات</th></tr></thead>
+                <tbody id="results-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        
+        <!-- ===== الأوائل ===== -->
+        <section class="view" id="view-awael" hidden>
+          <div class="card-block">
+            <div class="awael-head">
+              <h2>حلقات جامع المنار</h2>
+              <div class="sub">تقرير الأوائل التراكمي</div>
+            </div>
+            <div class="awael-grid" id="awael-grid"></div>
+          </div>
+        </section>
+        <!-- ===== سجل الأحداث ===== -->
+        <section class="view" id="view-events" hidden>
+          <div class="card-block">
+            <div class="panelhead"><h2 class="panelhead__title">سجل الأحداث</h2></div>
+            <div class="tbl-scroll">
+              <table class="tbl tbl--events">
+                <thead><tr><th class="col-idx">#</th><th class="col-name">الحدث</th><th>المستخدم</th><th>المدرسة</th><th>وقت الحدث</th></tr></thead>
+                <tbody id="events-tbody"></tbody>
+              </table>
+            </div>
+            <div class="pager" id="events-pager"></div>
+          </div>
+        </section>
+
+        
+        <!-- ===== الإعدادات: الصفحات ===== -->
+        <section class="view" id="view-pages" hidden>
+          <div class="card-block">
+            <div class="panelhead"><h2 class="panelhead__title">الصفحات</h2></div>
+            <div class="pages-grid" id="pages-grid"></div>
+          </div>
+        </section>
+        <!-- ===== شاشات البث المباشر ===== -->
+        <section class="view" id="view-screens" hidden>
+          <div id="screens-list">
+            <div class="card-block">
+              <div class="panelhead">
+                <h2 class="panelhead__title">شاشات البث المباشر</h2>
+                <div class="panelhead__actions"><button class="btn-pill btn-teal" id="screen-add">إضافة شاشة</button></div>
+              </div>
+              <div class="screens-grid" id="screens-grid"></div>
+            </div>
+          </div>
+          <div id="screen-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة شاشة عرض للطلاب</h2>
+              <div class="form-field"><label class="form-field__label">عنوان الشاشة</label><input class="form-control" type="text" placeholder="عنوان الشاشة" /></div>
+              <div class="radio-row">
+                <span class="r-lbl">المقرر:</span>
+                <label class="radio-item"><input type="radio" name="scr-c" checked /> الكل</label>
+                <label class="radio-item"><input type="radio" name="scr-c" /> مراجعة</label>
+                <label class="radio-item"><input type="radio" name="scr-c" /> تثبيت</label>
+                <label class="radio-item"><input type="radio" name="scr-c" /> حفظ</label>
+              </div>
+              <div class="radio-row">
+                <span class="r-lbl">النوع:</span>
+                <label class="radio-item"><input type="radio" name="scr-t" checked /> يومي</label>
+                <label class="radio-item"><input type="radio" name="scr-t" /> إسبوعي</label>
+                <label class="radio-item"><input type="radio" name="scr-t" /> تراكمي</label>
+              </div>
+              <h4 class="settings-sub-label">الحلقات</h4>
+              <div class="chk-grid"><label class="chk-item"><input type="checkbox" checked /><span>حلقة النور</span></label><label class="chk-item"><input type="checkbox" checked /><span>حلقة البشرى</span></label><label class="chk-item"><input type="checkbox" /><span>حلقة التبيان</span></label><label class="chk-item"><input type="checkbox" /><span>حلقة الهدى</span></label><label class="chk-item"><input type="checkbox" /><span>حلقة التنزيل</span></label><label class="chk-item"><input type="checkbox" /><span>حلقة الرحمة</span></label><label class="chk-item"><input type="checkbox" /><span>حلقة الذكر</span></label><label class="chk-item"><input type="checkbox" /><span>حلقة الفرقان</span></label></div>
+              <h4 class="settings-sub-label">المستويات التعليمية</h4>
+              <div class="chk-grid"><label class="chk-item"><input type="checkbox" /><span>المستوى الأول</span></label></div>
+              <div class="form-actions"><button class="btn-pill btn-green-fill" id="sf-save">تحديث</button><button class="btn-pill btn-dk-outline" id="sf-back">رجوع</button></div>
+            </div>
+          </div>
+        </section>
+
+        
+        <!-- ===== صفحة تسجيل الطالب ===== -->
+        <section class="view" id="view-regpage" hidden>
+          <div class="card-block">
+            <div class="reg-head">
+              <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-start">
+                <h2 class="panelhead__title">صفحة تسجيل الطالب</h2>
+                <button class="btn-pill btn-dk-outline">تحديث</button>
+              </div>
+              <div class="reg-head__left">
+                <button class="btn-pill btn-teal-outline"><svg viewBox="0 0 24 24" style="width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> معاينة الصفحة</button>
+                <button class="btn-pill btn-teal-outline"><svg viewBox="0 0 24 24" style="width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg> نسخ الرابط</button>
+              </div>
+            </div>
+            <div class="reg-card"><div class="reg-toggle"><label class="reg-check"><input type="checkbox" checked /><span class="lbl">صفحة تسجيل الطلاب نشطة</span></label><span class="lbl">البيانات الشخصية <span class="reg-x">✕</span></span></div></div>
+            <div class="reg-card"><label class="reg-check"><span class="lbl">عرض المراحل الدراسية</span></label><div class="reg-listbox" id="reg-stages"></div></div>
+            <div class="reg-card"><label class="reg-check"><input type="checkbox" /><span class="lbl">عرض الحلقات</span></label><div class="reg-listbox" id="reg-circles"></div></div>
+            <div class="reg-card"><label class="reg-check"><input type="checkbox" /><span class="lbl">عرض المستويات التعليمية</span></label><div class="reg-listbox" id="reg-levels"></div></div>
+          </div>
+        </section>
+        <!-- ===== مجموعات التقييم ===== -->
+        <section class="view" id="view-evalgroups" hidden>
+          <div id="eg-list">
+            <div class="card-block">
+              <div class="panelhead"><h2 class="panelhead__title">مجموعات التقييم</h2><div class="panelhead__actions"><button class="btn-pill btn-teal" id="btn-add-eg">إضافة مجموعة تقييم</button></div></div>
+              <table class="tbl"><thead><tr><th class="col-idx">#</th><th class="col-name">الإسم</th><th>الإجراءات</th></tr></thead><tbody id="eg-tbody"></tbody></table>
+            </div>
+          </div>
+          <div id="eg-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="eval-title">تقييمات المجموعة: <span class="hl" id="eg-form-name">تجربة</span></h2>
+              <div class="eval-count"><span>عدد التقييمات:</span> <button id="eval-minus">−</button> <span id="eval-num">2</span> <button id="eval-plus">+</button></div>
+              <div id="eval-rows"></div>
+              <div class="form-actions"><button class="btn-pill btn-teal" id="eval-save">حفظ</button><button class="btn-pill btn-dark" id="eval-back">رجوع</button></div>
+            </div>
+          </div>
+        </section>
+        <!-- ===== مجموعات الأبناء ===== -->
+        <section class="view" id="view-childgroups" hidden>
+          <div id="cg-list">
+            <div class="card-block">
+              <div class="panelhead"><h2 class="panelhead__title">مجموعات الأبناء</h2><div class="panelhead__actions"><button class="btn-pill btn-teal" id="btn-add-cg">إضافة ولي أمر</button></div></div>
+              <table class="tbl"><thead><tr><th class="col-idx">#</th><th class="col-name">ولي الأمر</th><th>الجوال</th><th>الأبناء</th><th>الإجراءات</th></tr></thead>
+              <tbody><tr><td colspan="5" class="tbl-empty">لا توجد بيانات مسجلة</td></tr></tbody></table>
+            </div>
+          </div>
+          <div id="cg-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة ولي أمر</h2>
+              <p class="invite-note">الرجاء إدخال نفس رقم الجوال الذي تم إدخاله في خانة رقم جوال ولي أمر الطالب عند تسجيل الطالب في المدرسة.</p>
+              <div class="form-grid2">
+                <div class="form-field"><label class="form-field__label">الإسم الأول لولي الأمر <span style="color:#dc3545">*</span></label><input class="form-control" type="text" /></div>
+                <div class="form-field"><label class="form-field__label">اسم الأب</label><input class="form-control" type="text" /></div>
+                <div class="form-field"><label class="form-field__label">اسم العائلة <span style="color:#dc3545">*</span></label><input class="form-control" type="text" /></div>
+                <div class="form-field"><label class="form-field__label">الجوال <span style="color:#dc3545">*</span></label><div class="phone-input"><span class="phone-flag"><span class="caret">▼</span><span class="flag"></span></span><input type="text" placeholder="051 234 5678" /></div></div>
+                <div class="form-field"><label class="form-field__label">البريد الإلكتروني</label><input class="form-control" type="text" placeholder="user@example.com" /></div>
+              </div>
+              <div class="form-field">
+                <label class="form-field__label">صلة القرابة <span style="color:#dc3545">*</span></label>
+                <div class="relation-radios"><label class="radio-item"><input type="radio" name="rel" /> والد</label><label class="radio-item"><input type="radio" name="rel" /> والدة</label><label class="radio-item"><input type="radio" name="rel" /> جد</label><label class="radio-item"><input type="radio" name="rel" /> جدة</label><label class="radio-item"><input type="radio" name="rel" /> عم</label><label class="radio-item"><input type="radio" name="rel" /> عمة</label><label class="radio-item"><input type="radio" name="rel" /> خال</label><label class="radio-item"><input type="radio" name="rel" /> خالة</label><label class="radio-item"><input type="radio" name="rel" /> غيرها</label></div>
+              </div>
+              <div class="form-actions"><button class="btn-pill btn-green-fill" id="cg-add">إضافة</button><button class="btn-pill btn-dk-outline" id="cg-back">رجوع</button></div>
+            </div>
+          </div>
+        </section>
+        <!-- ===== بيانات المدرسة ===== -->
+        <section class="view" id="view-school" hidden>
+          <div class="card-block form-card">
+            <h2 class="form-title">بيانات المدرسة</h2>
+            <div class="form-grid2">
+              <div class="form-field"><label class="form-field__label">اسم المدرسة</label><input class="form-control" type="text" value="حلقات جامع المنار" /></div>
+              <div class="form-field"><label class="form-field__label">اسم المدرسة (بالإنجليزية)</label><input class="form-control" type="text" /></div>
+              <div class="form-field"><label class="form-field__label">جوال المدرسة</label><div class="phone-input"><span class="phone-flag"><span class="caret">▼</span><span class="flag"></span></span><input type="text" placeholder="051 234 5678" /></div></div>
+              <div class="form-field"><label class="form-field__label">البريد الإلكتروني</label><input class="form-control" type="text" /></div>
+              <div class="form-field"><label class="form-field__label">المدينة</label><input class="form-control" type="text" /></div>
+              <div class="form-field"><label class="form-field__label">الحي</label><input class="form-control" type="text" /></div>
+            </div>
+            <div class="form-field"><label class="form-field__label">العنوان</label><input class="form-control" type="text" /></div>
+            <div class="form-actions"><button class="btn-pill btn-teal">حفظ</button></div>
+          </div>
+        </section>
+
+        
+        <!-- ===== إنجاز اليوم ===== -->
+        <section class="view" id="view-achday" hidden>
+          <div class="searchbar searchbar--filters"><button class="searchbar__btn">بحث</button><input class="searchbar__input" type="text" placeholder="البحث باسم المعلم" /><div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div><select class="searchbar__select"><option>الفصل الصيفي 1448</option></select></div>
+          <h2 class="reg-title">إنجاز اليوم</h2>
+          <div id="ach-daily-body"></div>
+        </section>
+        <!-- ===== إنجاز الحلقات ===== -->
+        <section class="view" id="view-achcircles" hidden>
+          <div class="searchbar searchbar--filters"><button class="searchbar__btn">بحث</button><input class="searchbar__input" type="text" placeholder="البحث باسم المعلم" /><div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div><select class="searchbar__select"><option>الفصل الصيفي 1448</option></select></div>
+          <h2 class="reg-title">إنجاز الحلقات</h2>
+          <div id="ach-circles-body"></div>
+        </section>
+        <!-- ===== التقارير الأسبوعية ===== -->
+        <section class="view" id="view-weekly" hidden>
+          <div class="searchbar searchbar--filters"><button class="searchbar__btn">بحث</button><input class="searchbar__input" type="text" placeholder="البحث باسم المعلم" /><div class="msel" data-msel-label="الحلقات" data-msel-items="circles" data-msel-unit="حلقة"></div><select class="searchbar__select"><option>الفصل الصيفي 1448</option></select></div>
+          <h2 class="reg-title">التقارير الأسبوعية</h2>
+          <div id="ach-weekly-body"></div>
+        </section>
+
+        
+        <!-- ===== إدارة النقل ===== -->
+        <section class="view" id="view-transport" hidden>
+          <div id="drv-list">
+            <div class="card-block">
+              <div class="panelhead">
+                <h2 class="panelhead__title">إدارة النقل</h2>
+                <div class="panelhead__actions"><button class="btn-pill btn-teal" id="btn-add-drv">إضافة سائق</button></div>
+              </div>
+              <table class="tbl tbl--drivers">
+                <thead><tr><th class="col-idx">#</th><th class="col-name">اسم السائق</th><th>الجوال</th><th>رقم السيارة</th><th>عدد الطلاب</th><th>الإجراءات</th></tr></thead>
+                <tbody><tr><td colspan="6" class="tbl-empty">لا توجد بيانات مسجلة</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+          <div id="drv-form" hidden>
+            <div class="card-block form-card">
+              <h2 class="form-title">إضافة سائق</h2>
+              <div class="form-grid2">
+                <div class="form-field"><label class="form-field__label">اسم السائق</label><input class="form-control" type="text" /></div>
+                <div class="form-field"><label class="form-field__label">الجوال</label><div class="phone-input"><span class="phone-flag"><span class="caret">▼</span><span class="flag"></span></span><input type="text" placeholder="051 234 5678" /></div></div>
+                <div class="form-field"><label class="form-field__label">رقم السيارة</label><input class="form-control" type="text" /></div>
+                <div class="form-field"><label class="form-field__label">نوع السيارة</label><input class="form-control" type="text" /></div>
+                <div class="form-field"><label class="form-field__label">لون السيارة</label><input class="form-control" type="text" /></div>
+                <div class="form-field"><label class="form-field__label">عدد المقاعد</label><input class="form-control" type="text" /></div>
+              </div>
+              <div class="form-actions"><button class="btn-pill btn-teal" id="drvf-add">إضافة</button><button class="btn-pill btn-dark" id="drvf-back">رجوع</button></div>
+            </div>
+          </div>
+        </section>
+
+        
+        <!-- ===== الملف الشخصي ===== -->
+        <section class="view" id="view-profile" hidden>
+          <div class="card-block" style="overflow:hidden;padding:0">
+            <div class="profile-banner"><img src="../assets/img/quran-banner.jpg" alt="" onerror="this.style.display='none'" /></div>
+            <div style="padding:0 22px 22px">
+              <div class="profile-head">
+                <button class="profile-logout" id="profile-logout"><svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>تسجيل الخروج</button>
+                <h2 id="profile-name">مصطفى قدسي</h2>
+              </div>
+              <h3 class="profile-section-title">تحديث بيانات الملف الشخصي</h3>
+              <div class="form-grid2">
+                <div class="form-field"><label class="form-field__label">الإسم الأول <span style="color:#dc3545">*</span></label><input class="form-control" id="pf-first" type="text" value="مصطفى" /></div>
+                <div class="form-field"><label class="form-field__label">الإسم الأخير <span style="color:#dc3545">*</span></label><input class="form-control" id="pf-last" type="text" value="قدسي" /></div>
+                <div class="form-field"><label class="form-field__label">البريد الإلكتروني <span style="color:#dc3545">*</span></label><input class="form-control" id="pf-email" type="text" value="almanar1435@gmail.com" /></div>
+                <div class="form-field"><label class="form-field__label">رقم الهاتف <span style="color:#dc3545">*</span></label><div class="phone-input"><span class="phone-flag"><span class="caret">▼</span><span class="flag"></span></span><input type="text" id="pf-phone" value="055 300 3071" /></div></div>
+                <div class="form-field"><label class="form-field__label">كلمة المرور الحالية</label><input class="form-control form-control--filled" type="password" value="123456" /></div>
+                <div class="form-field"><label class="form-field__label">كلمة المرور الجديدة</label><input class="form-control" type="password" /></div>
+                <div class="form-field"><label class="form-field__label">تأكيد كلمة المرور الجديدة</label><input class="form-control" type="password" /></div>
+              </div>
+              <div class="form-actions" style="justify-content:flex-start"><button class="btn-pill btn-teal">حفظ</button></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- صفحات أخرى (تُضاف لاحقاً) -->
+        <section class="view" id="view-empty" hidden></section>
+
+
+          <!-- نافذة استيراد بيانات الطلاب -->
+          <div class="modal-overlay" id="import-modal" hidden>
+            <div class="modal">
+              <div class="modal__header">
+                <h3 class="modal__title">إستيراد بيانات الطلاب</h3>
+                <button class="modal__close" id="import-close" aria-label="إغلاق">×</button>
+              </div>
+              <div class="modal__body">
+                <p class="modal__text">يمكنك تحميل نموذج إستيراد بيانات الطلاب <a class="link-teal" href="#">من هنا</a></p>
+                <p class="modal__note">الرجاء التأكد من تعبئة الحقول التالية: <b>الإسم الأول، إسم الأب، إسم الجد، إسم العائلة، جوال الطالب، جوال ولي الأمر</b></p>
+                <label class="modal__label">الملف</label>
+                <div class="file-input">
+                  <label class="file-btn">اختيار الملف<input type="file" id="import-file" hidden /></label>
+                  <span class="file-name" id="import-file-name">لم يتم اختيار ملف</span>
+                </div>
+              </div>
+              <div class="modal__footer">
+                <button class="btn-pill btn-teal-outline" id="import-do">إستيراد</button>
+                <button class="btn-pill btn-dk-outline" id="import-cancel">إلغاء</button>
+              </div>
+            </div>
+          </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/vendor/supabase.js"></script>
+  <script src="../assets/js/supabase-client.js"></script>
+  <script src="../assets/js/auth.js"></script>
+  <script src="../assets/js/dashboard-data.js"></script>
+  <script src="../assets/js/circles-data.js"></script>
+  <script src="../assets/js/teachers-data.js"></script>
+  <script src="../assets/js/students-data.js"></script>
+  <script src="../assets/js/courses-data.js"></script>
+  <script src="../assets/js/criteria-data.js"></script>
+  <script src="../assets/js/quick-data.js"></script>
+  <script src="../assets/js/dashboard.js"></script>
+  <script src="../assets/js/circles.js"></script>
+  <script src="../assets/js/teachers.js"></script>
+  <script src="../assets/js/teacher-extras.js"></script>
+  <script src="../assets/js/students.js"></script>
+  <script src="../assets/js/student-tabs.js"></script>
+  <script src="../assets/js/courses.js"></script>
+  <script src="../assets/js/criteria.js"></script>
+  <script src="../assets/js/quick.js"></script>
+  <script src="../assets/js/reg.js"></script>
+  <script src="../assets/js/reports.js"></script>
+  <script src="../assets/js/exams.js"></script>
+  <script src="../assets/js/groups.js"></script>
+  <script src="../assets/js/paths.js"></script>
+  <script src="../assets/js/attendance.js"></script>
+  <script src="../assets/js/users.js"></script>
+  <script src="../assets/js/roles.js"></script>
+  <script>
+    var s = KHLEL_AUTH.getSession();
+    if (!s || s.role !== "supervisor") { location.href = "../login-supervisor.html"; }
+    else {
+      var nm = s.name || "مصطفى قدسي";
+      var un = document.getElementById("user-name"); if (un) un.textContent = nm;
+      var unm = document.querySelector("#user-btn-mobile .nav-label"); if (unm) unm.textContent = nm;
+      var pn = document.getElementById("profile-name"); if (pn) pn.textContent = nm;
+    }
+    function doLogout() {
+      localStorage.removeItem("manar.session"); sessionStorage.removeItem("manar.session");
+      location.href = "../login-supervisor.html";
+    }
+    var pl = document.getElementById("profile-logout"); if (pl) pl.onclick = doLogout;
+
+    // طيّ / توسيع القائمة الجانبية
+    var layout = document.querySelector(".layout");
+    var ctog = document.getElementById("collapse-toggle");
+    if (ctog) ctog.onclick = function () { layout.classList.toggle("is-collapsed"); };
+
+    // فتح الملف الشخصي عند الضغط على اسم المستخدم
+    function openProfile(e) {
+      if (e) e.preventDefault();
+      document.querySelectorAll(".content__body .view").forEach(function (v) { v.hidden = (v.id !== "view-profile"); });
+      document.querySelectorAll(".sidebar .nav-item").forEach(function (a) { a.classList.remove("is-active"); });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    var ub = document.getElementById("user-btn"); if (ub) ub.onclick = openProfile;
+    var ubm = document.getElementById("user-btn-mobile"); if (ubm) ubm.onclick = openProfile;
+
+    /* ===== تعبئة لوحة التحكم ===== */
+    (function () {
+      // مربعات الأجزاء ١..٣٠
+      var track = document.getElementById("juz-track");
+      var boxes = [];
+      for (var i = 1; i <= 30; i++) {
+        var box = document.createElement("div");
+        box.className = "juz-box";
+        box.innerHTML = '<div class="juz-box__label">الجزء ' + i + ':</div>' +
+                        '<div class="juz-box__num">0</div>';
+        track.appendChild(box);
+        boxes.push(box.querySelector(".juz-box__num"));
+      }
+
+      // شريط تمرير مخصّص (سهمان + مقبض) — يعتمد التمرير الأصلي (موثوق وRTL)
+      var scrollbar = document.getElementById("juz-scrollbar");
+      var thumb = document.getElementById("juz-thumb");
+      function scrollable() { return Math.max(0, track.scrollWidth - track.clientWidth); }
+      function ratio() { var m = scrollable(); return m ? Math.min(1, Math.abs(track.scrollLeft) / m) : 0; }
+      function syncThumb() {
+        var tw = scrollbar.clientWidth;
+        var vis = track.clientWidth / Math.max(1, track.scrollWidth);
+        var w = Math.max(40, Math.min(tw, vis * tw));
+        thumb.style.width = w + "px";
+        thumb.style.left = "auto";
+        thumb.style.right = (ratio() * (tw - w)) + "px";   // يبدأ من اليمين (RTL)
+      }
+      var STEP = function () { return Math.round(track.clientWidth * 0.7); };
+      function toStart() { track.scrollBy({ left: STEP(), behavior: "smooth" }); }   // نحو الجزء الأول (يمين)
+      function toMore() { track.scrollBy({ left: -STEP(), behavior: "smooth" }); }   // نحو الأجزاء الأعلى (يسار)
+      window.addEventListener("resize", syncThumb);
+      track.addEventListener("scroll", syncThumb);
+      document.getElementById("juz-start").onclick = toStart;   // السهم الأيمن ← الجزء الأول
+      document.getElementById("juz-more").onclick = toMore;     // السهم الأيسر ← أجزاء أعلى
+      // سحب المقبض
+      var drag = false, startX = 0, startR = 0;
+      thumb.addEventListener("mousedown", function (e) { drag = true; startX = e.clientX; startR = ratio(); e.preventDefault(); });
+      window.addEventListener("mousemove", function (e) {
+        if (!drag) return;
+        var tw = scrollbar.clientWidth - thumb.offsetWidth;
+        var r = Math.min(1, Math.max(0, startR - (e.clientX - startX) / Math.max(1, tw)));  // اليسار = زيادة النسبة
+        var sign = track.scrollLeft < 0 || (track.scrollLeft === 0 && getComputedStyle(track).direction === "rtl") ? -1 : 1;
+        track.scrollLeft = sign * r * scrollable();
+      });
+      window.addEventListener("mouseup", function () { drag = false; });
+      // النقر على مسار الشريط
+      scrollbar.addEventListener("mousedown", function (e) {
+        if (e.target === thumb) return;
+        var rect = scrollbar.getBoundingClientRect();
+        var r = Math.min(1, Math.max(0, (rect.right - e.clientX) / rect.width));  // من اليمين
+        var sign = track.scrollLeft < 0 ? -1 : 1;
+        track.scrollLeft = sign * r * scrollable();
+      });
+      setTimeout(syncThumb, 60);
+
+      /* ===== نافذة: الطلاب في الجزء N ===== */
+      var JS_SURAHS = ["الفَاتِحَة","البَقَرَة","آل عِمرَان","النِّسَاء","المَائِدَة","الأنعَام","الأعرَاف","الأنفَال","التَّوبَة","يُونُس","هُود","يُوسُف","الرَّعد","إبراهِيم","الحِجر","النَّحل","الإسرَاء","الكَهف","مَريَم","طه","الأنبيَاء","الحَج","المُؤمِنُون","النُّور","الفُرقَان","الشُّعَرَاء","النَّمل","القَصَص","العَنكَبُوت","الرُّوم","لُقمَان","السَّجدَة","الأحزَاب","سَبَأ","فَاطِر","يس","الصَّافَّات","صٓ","الزُّمَر","غَافِر"];
+      var JS_NAMES = ["عمر ناصر الحبيب","عمير صديق رفيق","محمد عبدالرحمن عالم","أحمد عبد الله مرشد","مازن عبد الصمد قاسم","لؤي محمد الديواني","سليمان مأمون","فيصل شديد العمري","صفوان محمد العدناني","أنس عبد الرحمن","عبد الرحمن حسب الله أحمد","محمد ناصر الحبيب"];
+      var JS_SINCE = ["منذ شهر","منذ 5 أيام","منذ أسبوع","منذ 20 ساعة","منذ يومين","منذ 3 أيام","منذ ساعة","منذ 4 أيام"];
+      var JUZ_FIXED = {};
+      function juzStudents(n, count) {
+        return JUZ_FIXED[n] || [];   // تُملأ من قاعدة البيانات عند الربط
+      }
+      function openJuzModal(n, count) {
+        var studs = juzStudents(n, count);
+        var body = studs.length
+          ? studs.map(function (st) { return '<div class="juz-stud"><div class="juz-stud__name">' + st[0] + '</div><div class="juz-stud__ayah">' + st[1] + '</div><div class="juz-stud__since">' + st[2] + '</div></div>'; }).join("")
+          : '<div class="tbl-empty">لا يوجد طلاب في هذا الجزء</div>';
+        var ov = document.createElement("div");
+        ov.className = "modal-overlay juz-modal";
+        ov.innerHTML = '<div class="modal"><div class="modal__header"><h3 class="modal__title">الطلاب في الجزء ' + n + '</h3><button class="modal__close" aria-label="إغلاق">&times;</button></div><div class="modal__body">' + body + '</div></div>';
+        document.body.appendChild(ov);
+        function close() { ov.remove(); }
+        ov.querySelector(".modal__close").onclick = close;
+        ov.addEventListener("click", function (e) { if (e.target === ov) close(); });
+      }
+      Array.prototype.forEach.call(track.querySelectorAll(".juz-box"), function (box, idx) {
+        box.addEventListener("click", function () {
+          var count = parseInt((box.querySelector(".juz-box__num") || {}).textContent, 10) || 0;
+          openJuzModal(idx + 1, count);
+        });
+      });
+
+      function fmtDate(d) {
+        try { return new Date(d).toISOString().slice(0, 10); } catch (e) { return ""; }
+      }
+      function since(d) {
+        var diff = Date.now() - new Date(d).getTime();
+        var h = Math.floor(diff / 3600000);
+        if (h < 1) return "منذ أقل من ساعة";
+        if (h < 24) return "منذ " + h + " ساعة";
+        var days = Math.floor(h / 24);
+        return "منذ " + days + " يوم";
+      }
+
+      if (window.KHLEL_DASH) {
+        KHLEL_DASH.counts().then(function (c) {
+          document.getElementById("stat-circles").textContent = c.circles;
+          document.getElementById("stat-students").textContent = c.students;
+          document.getElementById("stat-teachers").textContent = c.teachers;
+        });
+        KHLEL_DASH.studentsPerJuz().then(function (arr) {
+          for (var i = 0; i < 30; i++) boxes[i].textContent = arr[i] || 0;
+          setTimeout(syncThumb, 30);
+        });
+        KHLEL_DASH.visits(5).then(function (rows) {
+          var body = document.getElementById("visits-body");
+          var empty = document.getElementById("visits-empty");
+          if (!rows.length) { empty.style.display = "block"; return; }
+          rows.forEach(function (r) {
+            var tr = document.createElement("tr");
+            tr.innerHTML =
+              '<td class="visits__student">' + r.student + '</td>' +
+              '<td>' + r.visits + '</td>' +
+              '<td>' + fmtDate(r.last) + '</td>' +
+              '<td>' + since(r.last) + '</td>';
+            body.appendChild(tr);
+          });
+        });
+      }
+    })();
+  </script>
+  <script src="../assets/js/vendor/xlsx.full.min.js"></script>
+  <script src="../assets/js/vendor/qrcode.js"></script>
+  <script src="../assets/js/extras2.js"></script>
+  <script src="../assets/js/extras3.js"></script>
+  <script src="../assets/js/settings.js"></script>
+  <script src="../assets/js/settings2.js"></script>
+  <script src="../assets/js/transport.js"></script>
+  <script src="../assets/js/export.js"></script>
+  <script src="../assets/js/course-participants.js"></script>
+  <script src="../assets/js/multiselect.js"></script>
+</body>
+</html>

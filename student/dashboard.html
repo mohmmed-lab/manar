@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سجل إنجاز الطالب — حلقات المنار</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="sp-body">
+  <div class="sp-layout">
+    <!-- القائمة الجانبية (كمبيوتر/لابتوب) + تبويبات علوية (جوال/آيباد) -->
+    <aside class="sp-side">
+      <div class="sp-side-logo"><img src="../assets/img/logo.png" alt="حلقات جامع المنار" /></div>
+      <nav class="sp-nav">
+        <button class="sp-navitem is-active" data-snav="record"><span class="sp-navic">📘</span><span>سجل الإنجاز</span></button>
+        <button class="sp-navitem" data-snav="map"><span class="sp-navic">🗺️</span><span>خريطة الحفظ</span></button>
+        <button class="sp-navitem" data-snav="surahs"><span class="sp-navic">📖</span><span>إنجاز السور</span></button>
+        <button class="sp-navitem" data-snav="exams"><span class="sp-navic">📝</span><span>الإختبارات</span></button>
+        <button class="sp-navitem" data-snav="plan"><span class="sp-navic">📅</span><span>خطة الطالب</span></button>
+      </nav>
+    </aside>
+
+    <main class="sp-main">
+      <section class="sp-view" data-sview="record"></section>
+      <section class="sp-view" data-sview="map" hidden></section>
+      <section class="sp-view" data-sview="surahs" hidden></section>
+      <section class="sp-view" data-sview="exams" hidden></section>
+      <section class="sp-view" data-sview="plan" hidden></section>
+
+      <footer class="sp-footer">© 2026 منصة خليل &nbsp;•&nbsp; معلومات عن منصة خليل &nbsp;•&nbsp; الشروط والأحكام &nbsp;•&nbsp; سياسات الخصوصية</footer>
+    </main>
+  </div>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/supabase-client.js"></script>
+  <script src="../assets/js/demo-data.js"></script>
+  <script src="../assets/js/auth.js"></script>
+  <script src="../assets/js/quran-pages.js"></script>
+  <script src="../assets/js/student-portal.js"></script>
+</body>
+</html>
